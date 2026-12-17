@@ -1,0 +1,55 @@
+{
+ "case": "C052",
+ "cost_usd": 0.0085995,
+ "duration_ms": 2163,
+ "effort": null,
+ "key": "3d81edd453ac98f0",
+ "model": "sonnet",
+ "output": {
+  "document_number": "AB-27-00489",
+  "lines": [
+   {
+    "description": "Frequenzumrichter 1,5 kW",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 389,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-19",
+      "quantity": 10,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "KA-7720",
+    "unit": "PCE"
+   },
+   {
+    "description": "Lagerbock UCP 205",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 17.45,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-26",
+      "quantity": 5,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "KA-3305",
+    "unit": "PCE"
+   }
+  ]
+ },
+ "prompt": "<message>\nVon: Auftragsabwicklung <ab@kessler-antriebe.example>\nBetreff: Auftragsbestaetigung AB-27-00489 zu Ihrer Bestellung 4500010052\n\nSehr geehrte Damen und Herren,\n\nanbei unsere Auftragsbestaetigung.\n\nAUFTRAGSBESTAETIGUNG Nr. AB-27-00489                 Datum: 15.01.2027\nIhre Bestellung: 4500010052 vom 13.01.2027\n\nPos  Ihre Pos  Artikel-Nr.  Bezeichnung                          Menge ME   Preis/ME EUR  Liefertermin\n1    10        KA-7720      Frequenzumrichter 1,5 kW                10 Stk        389,00  19.02.2027\n\nSeite 1 von 2\n\f\nKessler Antriebstechnik GmbH - Auftragsbestaetigung AB-27-00489 - Seite 2 von 2\n\nPos  Ihre Pos  Artikel-Nr.  Bezeichnung                          Menge ME   Preis/ME EUR  Liefertermin\n2    20        KA-3305      Lagerbock UCP 205                        5 Stk         17,45  26.02.2027\n\nLieferung frei Haus, Zahlungsbedingungen: 30 Tage netto.\nEs gelten unsere Allgemeinen Geschaeftsbedingungen.\n\nMit freundlichen Gruessen\nAuftragsabwicklung\nKessler Antriebstechnik GmbH\n</message>\n\nOur purchase order 4500010052 in the ERP (supplier S100):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"KA-7720\",\n  \"description\": \"Frequenzumrichter 1,5 kW\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"KA-3305\",\n  \"description\": \"Lagerbock UCP 205\",\n  \"unit\": \"PCE\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "run": 2,
+ "variant": "blind"
+}

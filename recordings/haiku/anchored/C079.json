@@ -1,0 +1,79 @@
+{
+ "case": "C079",
+ "cost_usd": 0.000939,
+ "duration_ms": 5442,
+ "effort": null,
+ "key": "518b0f6c6ce6a048",
+ "model": "haiku",
+ "output": {
+  "deviations": [
+   "Position 10 (GS-HA-12): the supplier does not confirm a price. It states 'Tagespreis am Liefertag' (daily price on delivery day), so the net price cannot be checked against the ordered 9.60 EUR per piece within the 1 % tolerance.",
+   "Position 20 (GS-FL-200): quantity 10 lfm (metres) is accepted as MTR; price 6.85 EUR, delivery 2027-02-11 - no deviation.",
+   "Position 30 (GS-WK-50): price 14.20 EUR, quantity 20 and delivery 2027-02-18 agree with the order - no deviation.",
+   "Supplier reference 'Unser Zeichen' GS/AB/27/134 is used as the order confirmation number."
+  ],
+  "document_number": "GS/AB/27/134",
+  "lines": [
+   {
+    "description": "Halteblech gekantet",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": null,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-11",
+      "quantity": 40,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-HA-12",
+    "unit": "PCE"
+   },
+   {
+    "description": "Flachstahl 40x5 S235",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 6.85,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-11",
+      "quantity": 10,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-FL-200",
+    "unit": "MTR"
+   },
+   {
+    "description": "Winkelkonsole verzinkt 50 mm",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 14.2,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-18",
+      "quantity": 20,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-WK-50",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "deviation"
+ },
+ "prompt": "<message>\nVon: Buero <buero@gerber-metallbau.example>\nBetreff: Ihre Bestellung 4500010079\n\nGerber & Sohn Metallbau GmbH - Auftragsbestaetigung\n\nUnser Zeichen: GS/AB/27/134        Ihr Zeichen: Bestellung 4500010079\n\nWir bestaetigen dankend:\n\nIhre Position 10 - Art. GS-HA-12 Halteblech gekantet\n   Menge: 40 Stueck   Einzelpreis: Tagespreis am Liefertag   Liefertermin: 11.02.2027\n\nIhre Position 20 - Art. GS-FL-200 Flachstahl 40x5 S235\n   Menge: 10 lfm   Einzelpreis: 6,85 EUR   Liefertermin: 11.02.2027\n\nIhre Position 30 - Art. GS-WK-50 Winkelkonsole verzinkt 50 mm\n   Menge: 20 Stueck   Einzelpreis: 14,20 EUR   Liefertermin: 18.02.2027\n\nMit freundlichen Gruessen\nGerber & Sohn Metallbau GmbH\n</message>\n\nOur purchase order 4500010079 in the ERP (supplier S600):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"GS-HA-12\",\n  \"description\": \"Halteblech gekantet\",\n  \"unit\": \"PCE\",\n  \"quantity\": 40.0,\n  \"net_price_per_unit\": 9.6,\n  \"requested_delivery\": \"2027-02-11\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"GS-FL-200\",\n  \"description\": \"Flachstahl 40x5 S235\",\n  \"unit\": \"MTR\",\n  \"quantity\": 10.0,\n  \"net_price_per_unit\": 6.85,\n  \"requested_delivery\": \"2027-02-11\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"GS-WK-50\",\n  \"description\": \"Winkelkonsole verzinkt 50 mm\",\n  \"unit\": \"PCE\",\n  \"quantity\": 20.0,\n  \"net_price_per_unit\": 14.2,\n  \"requested_delivery\": \"2027-02-18\"\n }\n]\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "variant": "anchored"
+}

@@ -1,0 +1,76 @@
+{
+ "case": "C083",
+ "cost_usd": 0.0109549,
+ "duration_ms": 3102,
+ "effort": null,
+ "key": "3c4ba7aa444f4c12",
+ "model": "sonnet",
+ "output": {
+  "deviations": [
+   "Position 20 (GS-TR-80): bestätigte Menge 3 m statt bestellter 5 m"
+  ],
+  "document_number": "GS/AB/27/142",
+  "lines": [
+   {
+    "description": "Flachstahl 40x5 S235",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 6.85,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-18",
+      "quantity": 40,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-FL-200",
+    "unit": "MTR"
+   },
+   {
+    "description": "Traeger HEA 80",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 24.7,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-18",
+      "quantity": 3,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-TR-80",
+    "unit": "MTR"
+   },
+   {
+    "description": "Winkelkonsole verzinkt 50 mm",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 14.2,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-18",
+      "quantity": 40,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-WK-50",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "deviation"
+ },
+ "prompt": "<message>\nVon: Buero <buero@gerber-metallbau.example>\nBetreff: Ihre Bestellung 4500010083\n\nGerber & Sohn Metallbau GmbH - Auftragsbestaetigung\n\nUnser Zeichen: GS/AB/27/142        Ihr Zeichen: Bestellung 4500010083\n\nWir bestaetigen dankend:\n\nArt. GS-FL-200 Flachstahl 40x5 S235\n   Menge: 40 lfm   Einzelpreis: 6,85 EUR   Liefertermin: 18.02.2027\n\nArt. GS-TR-80 Traeger HEA 80\n   Menge: 3 lfm   Einzelpreis: 24,70 EUR   Liefertermin: 18.02.2027\n\nArt. GS-WK-50 Winkelkonsole verzinkt 50 mm\n   Menge: 40 Stueck   Einzelpreis: 14,20 EUR   Liefertermin: 18.02.2027\n\nMit freundlichen Gruessen\nGerber & Sohn Metallbau GmbH\n</message>\n\nOur purchase order 4500010083 in the ERP (supplier S600):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"GS-FL-200\",\n  \"description\": \"Flachstahl 40x5 S235\",\n  \"unit\": \"MTR\",\n  \"quantity\": 40.0,\n  \"net_price_per_unit\": 6.85,\n  \"requested_delivery\": \"2027-02-18\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"GS-TR-80\",\n  \"description\": \"Traeger HEA 80\",\n  \"unit\": \"MTR\",\n  \"quantity\": 5.0,\n  \"net_price_per_unit\": 24.7,\n  \"requested_delivery\": \"2027-02-18\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"GS-WK-50\",\n  \"description\": \"Winkelkonsole verzinkt 50 mm\",\n  \"unit\": \"PCE\",\n  \"quantity\": 40.0,\n  \"net_price_per_unit\": 14.2,\n  \"requested_delivery\": \"2027-02-18\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "variant": "anchored"
+}

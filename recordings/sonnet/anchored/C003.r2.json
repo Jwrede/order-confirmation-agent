@@ -1,0 +1,59 @@
+{
+ "case": "C003",
+ "cost_usd": 0.009714899999999999,
+ "duration_ms": 2859,
+ "effort": null,
+ "key": "5fe9133402ddf5d2",
+ "model": "sonnet",
+ "output": {
+  "deviations": [
+   "Item 20 (KA-7720): confirmed price 408.45 EUR per piece vs. order price 389.00 EUR (+5.0 %), exceeds 1 % tolerance."
+  ],
+  "document_number": "AB-27-00426",
+  "lines": [
+   {
+    "description": "Getriebemotor 0,75 kW",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 538,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-25",
+      "quantity": 10,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "KA-4480",
+    "unit": "PCE"
+   },
+   {
+    "description": "Frequenzumrichter 1,5 kW",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 408.45,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-25",
+      "quantity": 5,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "KA-7720",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "deviation"
+ },
+ "prompt": "<message>\nVon: Auftragsabwicklung <ab@kessler-antriebe.example>\nBetreff: Auftragsbestaetigung AB-27-00426 zu Ihrer Bestellung 4500010003\n\nSehr geehrte Damen und Herren,\n\nanbei unsere Auftragsbestaetigung.\n\nAUFTRAGSBESTAETIGUNG Nr. AB-27-00426                 Datum: 21.01.2027\nIhre Bestellung: 4500010003 vom 18.01.2027\n\nPos  Ihre Pos  Artikel-Nr.  Bezeichnung                          Menge ME   Preis/ME EUR  Liefertermin\n1    10        KA-4480      Getriebemotor 0,75 kW                   10 Stk        538,00  25.02.2027\n2    20        KA-7720      Frequenzumrichter 1,5 kW                 5 Stk        408,45  25.02.2027\n\nLieferung frei Haus, Zahlungsbedingungen: 30 Tage netto.\nEs gelten unsere Allgemeinen Geschaeftsbedingungen.\n\nMit freundlichen Gruessen\nAuftragsabwicklung\nKessler Antriebstechnik GmbH\n</message>\n\nOur purchase order 4500010003 in the ERP (supplier S100):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"KA-4480\",\n  \"description\": \"Getriebemotor 0,75 kW\",\n  \"unit\": \"PCE\",\n  \"quantity\": 10.0,\n  \"net_price_per_unit\": 538.0,\n  \"requested_delivery\": \"2027-02-25\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"KA-7720\",\n  \"description\": \"Frequenzumrichter 1,5 kW\",\n  \"unit\": \"PCE\",\n  \"quantity\": 5.0,\n  \"net_price_per_unit\": 389.0,\n  \"requested_delivery\": \"2027-02-25\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "run": 2,
+ "variant": "anchored"
+}

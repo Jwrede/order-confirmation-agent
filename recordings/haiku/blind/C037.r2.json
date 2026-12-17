@@ -1,0 +1,55 @@
+{
+ "case": "C037",
+ "cost_usd": 0.00048834,
+ "duration_ms": 3619,
+ "effort": null,
+ "key": "d745f6105b546dcc",
+ "model": "haiku",
+ "output": {
+  "document_number": "HFS-5544",
+  "lines": [
+   {
+    "description": "Pressure gauge 0-16 bar",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 12.75,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": true,
+      "date": "2027-02-12",
+      "quantity": 20,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-415",
+    "unit": "PCE"
+   },
+   {
+    "description": "Check valve DN32",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 31.4,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-22",
+      "quantity": 25,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-230",
+    "unit": "PCE"
+   }
+  ]
+ },
+ "prompt": "<message>\nFrom: Sales Team <sales@hollis-fluid.example>\nSubject: RE: PO 4500010037\n\nHello,\n\nwe confirm your purchase order 4500010037 with the following changes (order acknowledgement HFS-5544):\n\n- Line 20: delivery moves to 22 Feb 2027.\n\nAll other lines as ordered.\n\nBest regards\nSales Team\nHollis Fluid Systems\n\n-----Original Message-----\nPurchase order 4500010037 of 09 Jan 2027\nLine 10  HF-415  Pressure gauge 0-16 bar  quantity 20 PCE  price EUR 12.75  delivery 2027-02-12\nLine 20  HF-230  Check valve DN32  quantity 25 PCE  price EUR 31.40  delivery 2027-02-19\n</message>\n\nOur purchase order 4500010037 in the ERP (supplier S500):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"HF-415\",\n  \"description\": \"Pressure gauge 0-16 bar\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"HF-230\",\n  \"description\": \"Check valve DN32\",\n  \"unit\": \"PCE\"\n }\n]\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "run": 2,
+ "variant": "blind"
+}

@@ -1,0 +1,92 @@
+{
+ "case": "C066",
+ "cost_usd": 0.0011671399999999997,
+ "duration_ms": 8973,
+ "effort": null,
+ "key": "eac8711c8b3522bd",
+ "model": "haiku",
+ "output": {
+  "deviations": [
+   "Pos. 10, 20 and 30: the supplier adds a 3.5 % alloy surcharge (Legierungszuschlag) on all items, so the net price per unit rises about 3.5 % above the order price, beyond our 1 % tolerance. The printed prices (0.084, 0.940, 0.045) do not include it.",
+   "Surcharge line (po_item null) is not on our purchase order; no amount is stated, only the 3.5 % rate.",
+   "Pos. 10: delivery KW 7 (2027-W07, Friday 2027-02-19) matches requested date 2027-02-19.",
+   "Pos. 20 and 30: delivery KW 8 (2027-W08, Friday 2027-02-26) matches requested date 2027-02-26.",
+   "Quantities, article numbers and units (PCE) match the order."
+  ],
+  "document_number": "BS-2027-323",
+  "lines": [
+   {
+    "description": "Sechskantschraube M8x40 8.8 verzinkt",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 0.084,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 5000,
+      "week": "2027-W07"
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "BS-M8x40",
+    "unit": "PCE"
+   },
+   {
+    "description": "Gewindestange M6 1 m",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 0.94,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 200,
+      "week": "2027-W08"
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "BS-GW-M6",
+    "unit": "PCE"
+   },
+   {
+    "description": "Duebel 8x40",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 0.045,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 5000,
+      "week": "2027-W08"
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "BS-DU-8",
+    "unit": "PCE"
+   },
+   {
+    "description": "Legierungszuschlag 3,5 % auf alle Positionen (ab sofort, kein Betrag genannt)",
+    "discount_percent": 0,
+    "po_item": null,
+    "price": null,
+    "price_unit": 1,
+    "schedule": [],
+    "status": "confirmed",
+    "supplier_part_no": "",
+    "unit": "C62"
+   }
+  ],
+  "verdict": "deviation"
+ },
+ "prompt": "<message>\nVon: Jana Brandt <j.brandt@brandt-schrauben.example>\nBetreff: AW: Bestellung 4500010066\n\nHallo zusammen,\n\ndanke fuer die Bestellung 4500010066, hier kurz unsere Bestaetigung (unsere Nr. BS-2027-323):\n\nPos. 10, BS-M8x40 Sechskantschraube M8x40 8.8 verzinkt: 5.000 Stueck zu 0,084 EUR je Stueck, Lieferung in KW 7.\nPos. 20, BS-GW-M6 Gewindestange M6 1 m: 200 Stueck zu 0,940 EUR je Stueck, Lieferung in KW 8.\nPos. 30, BS-DU-8 Duebel 8x40: 5.000 Stueck zu 0,045 EUR je Stueck, Lieferung in KW 8.\n\nAchtung: ab sofort kommt ein Legierungszuschlag von 3,5 % auf alle Positionen dazu.\n\nViele Gruesse\nJana Brandt\nBrandt Schrauben KG\nTelefon 0000 000000\n</message>\n\nOur purchase order 4500010066 in the ERP (supplier S300):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"BS-M8x40\",\n  \"description\": \"Sechskantschraube M8x40 8.8 verzinkt\",\n  \"unit\": \"PCE\",\n  \"quantity\": 5000.0,\n  \"net_price_per_unit\": 0.084,\n  \"requested_delivery\": \"2027-02-19\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"BS-GW-M6\",\n  \"description\": \"Gewindestange M6 1 m\",\n  \"unit\": \"PCE\",\n  \"quantity\": 200.0,\n  \"net_price_per_unit\": 0.94,\n  \"requested_delivery\": \"2027-02-26\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"BS-DU-8\",\n  \"description\": \"Duebel 8x40\",\n  \"unit\": \"PCE\",\n  \"quantity\": 5000.0,\n  \"net_price_per_unit\": 0.045,\n  \"requested_delivery\": \"2027-02-26\"\n }\n]\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "run": 2,
+ "variant": "anchored"
+}

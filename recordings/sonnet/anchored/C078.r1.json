@@ -1,0 +1,95 @@
+{
+ "case": "C078",
+ "cost_usd": 0.0160929,
+ "duration_ms": 7125,
+ "effort": null,
+ "key": "2b89ce61a2f8e99f",
+ "model": "sonnet",
+ "output": {
+  "deviations": [
+   "Energy surcharge of 4 % on all lines is not on the purchase order; it raises the net price of items 10, 20 and 30 beyond the 1 % tolerance."
+  ],
+  "document_number": "HFS-5571",
+  "lines": [
+   {
+    "description": "Solenoid valve 24 V DC",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 64,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": true,
+      "date": "2027-02-25",
+      "quantity": 40,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-702",
+    "unit": "PCE"
+   },
+   {
+    "description": "Hose assembly 1/2 in 2 m",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 19.8,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": true,
+      "date": "2027-02-25",
+      "quantity": 40,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-520",
+    "unit": "PCE"
+   },
+   {
+    "description": "Check valve DN32",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 31.4,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": true,
+      "date": "2027-02-25",
+      "quantity": 12,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-230",
+    "unit": "PCE"
+   },
+   {
+    "description": "Energy surcharge 4 % on all lines",
+    "discount_percent": 0,
+    "po_item": null,
+    "price": null,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 1,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "deviation"
+ },
+ "prompt": "<message>\nFrom: Sales Team <sales@hollis-fluid.example>\nSubject: RE: PO 4500010078\n\nHello,\n\nwe confirm your purchase order 4500010078 as placed. Our order acknowledgement number is HFS-5571.\n\nPlease note: an energy surcharge of 4 % applies to all lines.\n\nBest regards\nSales Team\nHollis Fluid Systems\n\n-----Original Message-----\nPurchase order 4500010078 of 22 Jan 2027\nLine 10  HF-702  Solenoid valve 24 V DC  quantity 40 PCE  price EUR 64.00  delivery 2027-02-25\nLine 20  HF-520  Hose assembly 1/2 in 2 m  quantity 40 PCE  price EUR 19.80  delivery 2027-02-25\nLine 30  HF-230  Check valve DN32  quantity 12 PCE  price EUR 31.40  delivery 2027-02-25\n</message>\n\nOur purchase order 4500010078 in the ERP (supplier S500):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"HF-702\",\n  \"description\": \"Solenoid valve 24 V DC\",\n  \"unit\": \"PCE\",\n  \"quantity\": 40.0,\n  \"net_price_per_unit\": 64.0,\n  \"requested_delivery\": \"2027-02-25\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"HF-520\",\n  \"description\": \"Hose assembly 1/2 in 2 m\",\n  \"unit\": \"PCE\",\n  \"quantity\": 40.0,\n  \"net_price_per_unit\": 19.8,\n  \"requested_delivery\": \"2027-02-25\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"HF-230\",\n  \"description\": \"Check valve DN32\",\n  \"unit\": \"PCE\",\n  \"quantity\": 12.0,\n  \"net_price_per_unit\": 31.4,\n  \"requested_delivery\": \"2027-02-25\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "run": 1,
+ "variant": "anchored"
+}

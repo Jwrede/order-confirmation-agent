@@ -1,0 +1,58 @@
+{
+ "case": "C072",
+ "cost_usd": 0.0107009,
+ "duration_ms": 3687,
+ "effort": null,
+ "key": "4c13151ce14842c7",
+ "model": "sonnet",
+ "output": {
+  "deviations": [
+   "Item 10: net price 0.38745 EUR per piece (43.05 per 100 less 10 %) vs. order price 0.369 EUR, +5.0 %, above the 1 % tolerance."
+  ],
+  "document_number": "2027-AB-1158",
+  "lines": [
+   {
+    "description": "Kabelverschraubung PA M12",
+    "discount_percent": 10,
+    "po_item": 10,
+    "price": 43.05,
+    "price_unit": 100,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-23",
+      "quantity": 500,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "VK-PA-012",
+    "unit": "PCE"
+   },
+   {
+    "description": "Dichtring EPDM 75",
+    "discount_percent": 10,
+    "po_item": 20,
+    "price": 33.8,
+    "price_unit": 100,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-23",
+      "quantity": 200,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "VK-DI-075",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "deviation"
+ },
+ "prompt": "<message>\nVon: Vertrieb Innendienst <innendienst@veltra.example>\nBetreff: Auftragsbestaetigung 2027-AB-1158\n\nGuten Tag,\n\nwir bestaetigen Ihren Auftrag wie folgt.\n\nAuftragsbestaetigung 2027-AB-1158\nBestellnummer Kunde: 4500010072\nBelegdatum: 26.01.2027\n\nPos | Kd.-Pos | Material | Text | Menge | ME | Listenpreis je 100 ME EUR | Termin\n1 | 10 | VK-PA-012 | Kabelverschraubung PA M12 | 500 | ST | 43,05 | 2027-02-23\n2 | 20 | VK-DI-075 | Dichtring EPDM 75 | 200 | ST | 33,80 | 2027-02-23\n\nAuf alle Positionen gewaehren wir 10 % Rabatt.\n\nPreise netto zzgl. MwSt. Lieferbedingung: FCA Werk.\n\nFreundliche Gruesse\nVertrieb Innendienst\nVeltra Kunststoffe GmbH\n</message>\n\nOur purchase order 4500010072 in the ERP (supplier S400):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"VK-PA-012\",\n  \"description\": \"Kabelverschraubung PA M12\",\n  \"unit\": \"PCE\",\n  \"quantity\": 500.0,\n  \"net_price_per_unit\": 0.369,\n  \"requested_delivery\": \"2027-02-23\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"VK-DI-075\",\n  \"description\": \"Dichtring EPDM 75\",\n  \"unit\": \"PCE\",\n  \"quantity\": 200.0,\n  \"net_price_per_unit\": 0.3042,\n  \"requested_delivery\": \"2027-02-23\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "variant": "anchored"
+}

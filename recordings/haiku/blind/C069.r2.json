@@ -1,0 +1,84 @@
+{
+ "case": "C069",
+ "cost_usd": 0.00073399,
+ "duration_ms": 5061,
+ "effort": null,
+ "key": "64c9fb3f929d9db0",
+ "model": "haiku",
+ "output": {
+  "document_number": "2027-AB-1143",
+  "lines": [
+   {
+    "description": "Schlauch PVC 12x2",
+    "discount_percent": 10,
+    "po_item": 10,
+    "price": 128,
+    "price_unit": 100,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-16",
+      "quantity": 250,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "VK-SL-300",
+    "unit": "MTR"
+   },
+   {
+    "description": "Stopfen PA M16",
+    "discount_percent": 10,
+    "po_item": 20,
+    "price": 12.4,
+    "price_unit": 100,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-16",
+      "quantity": 500,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "VK-ST-016",
+    "unit": "PCE"
+   },
+   {
+    "description": "Gehaeuse PP grau 220x120",
+    "discount_percent": 10,
+    "po_item": 30,
+    "price": 186,
+    "price_unit": 100,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-23",
+      "quantity": 500,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "VK-PP-220",
+    "unit": "PCE"
+   },
+   {
+    "description": "Energiekostenzuschlag 4 % auf Warenwert",
+    "discount_percent": 0,
+    "po_item": null,
+    "price": null,
+    "price_unit": 1,
+    "schedule": [],
+    "status": "confirmed",
+    "supplier_part_no": "",
+    "unit": "C62"
+   }
+  ]
+ },
+ "prompt": "<message>\nVon: Vertrieb Innendienst <innendienst@veltra.example>\nBetreff: Auftragsbestaetigung 2027-AB-1143\n\nGuten Tag,\n\nwir bestaetigen Ihren Auftrag wie folgt.\n\nAuftragsbestaetigung 2027-AB-1143\nBestellnummer Kunde: 4500010069\nBelegdatum: 24.01.2027\n\nPos | Kd.-Pos | Material | Text | Menge | ME | Listenpreis je 100 ME EUR | Rabatt | Termin\n1 | 10 | VK-SL-300 | Schlauch PVC 12x2 | 250 | M | 128,00 | 10 % | 2027-02-16\n2 | 20 | VK-ST-016 | Stopfen PA M16 | 500 | ST | 12,40 | 10 % | 2027-02-16\n3 | 30 | VK-PP-220 | Gehaeuse PP grau 220x120 | 500 | ST | 186,00 | 10 % | 2027-02-23\n\nHinweis: Wir berechnen einen Energiekostenzuschlag von 4 % auf den Warenwert.\n\nPreise netto zzgl. MwSt. Lieferbedingung: FCA Werk.\n\nFreundliche Gruesse\nVertrieb Innendienst\nVeltra Kunststoffe GmbH\n</message>\n\nOur purchase order 4500010069 in the ERP (supplier S400):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"VK-SL-300\",\n  \"description\": \"Schlauch PVC 12x2\",\n  \"unit\": \"MTR\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"VK-ST-016\",\n  \"description\": \"Stopfen PA M16\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"VK-PP-220\",\n  \"description\": \"Gehaeuse PP grau 220x120\",\n  \"unit\": \"PCE\"\n }\n]\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "run": 2,
+ "variant": "blind"
+}

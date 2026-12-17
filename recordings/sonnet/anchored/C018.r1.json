@@ -1,0 +1,75 @@
+{
+ "case": "C018",
+ "cost_usd": 0.0116969,
+ "duration_ms": 3654,
+ "effort": null,
+ "key": "2c101593284a6198",
+ "model": "sonnet",
+ "output": {
+  "deviations": [],
+  "document_number": "BS-2027-311",
+  "lines": [
+   {
+    "description": "Gewindestange M6 1 m",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 0.94,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 200,
+      "week": "2027-W07"
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "BS-GW-M6",
+    "unit": "PCE"
+   },
+   {
+    "description": "Sechskantschraube M8x40 8.8 verzinkt",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 0.084,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 2500,
+      "week": "2027-W08"
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "BS-M8x40",
+    "unit": "PCE"
+   },
+   {
+    "description": "Duebel 8x40",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 0.045,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 2500,
+      "week": "2027-W07"
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "BS-DU-8",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "match"
+ },
+ "prompt": "<message>\nVon: Jana Brandt <j.brandt@brandt-schrauben.example>\nBetreff: AW: Bestellung 4500010018\n\nHallo zusammen,\n\ndanke fuer die Bestellung 4500010018, hier kurz unsere Bestaetigung (unsere Nr. BS-2027-311):\n\nPos. 10, BS-GW-M6 Gewindestange M6 1 m: 200 Stueck zu 0,940 EUR je Stueck, Lieferung in KW 7.\nPos. 20, BS-M8x40 Sechskantschraube M8x40 8.8 verzinkt: 2.500 Stueck zu 0,084 EUR je Stueck, Lieferung in KW 8.\nPos. 30, BS-DU-8 Duebel 8x40: 2.500 Stueck zu 0,045 EUR je Stueck, Lieferung in KW 7.\n\nViele Gruesse\nJana Brandt\nBrandt Schrauben KG\nTelefon 0000 000000\n</message>\n\nOur purchase order 4500010018 in the ERP (supplier S300):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"BS-GW-M6\",\n  \"description\": \"Gewindestange M6 1 m\",\n  \"unit\": \"PCE\",\n  \"quantity\": 200.0,\n  \"net_price_per_unit\": 0.94,\n  \"requested_delivery\": \"2027-02-19\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"BS-M8x40\",\n  \"description\": \"Sechskantschraube M8x40 8.8 verzinkt\",\n  \"unit\": \"PCE\",\n  \"quantity\": 2500.0,\n  \"net_price_per_unit\": 0.084,\n  \"requested_delivery\": \"2027-02-26\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"BS-DU-8\",\n  \"description\": \"Duebel 8x40\",\n  \"unit\": \"PCE\",\n  \"quantity\": 2500.0,\n  \"net_price_per_unit\": 0.045,\n  \"requested_delivery\": \"2027-02-19\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "run": 1,
+ "variant": "anchored"
+}

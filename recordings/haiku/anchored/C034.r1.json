@@ -1,0 +1,57 @@
+{
+ "case": "C034",
+ "cost_usd": 0.00044271,
+ "duration_ms": 3194,
+ "effort": null,
+ "key": "d826c1b368c5aff5",
+ "model": "haiku",
+ "output": {
+  "deviations": [],
+  "document_number": "HFS-5535",
+  "lines": [
+   {
+    "description": "Pressure gauge 0-16 bar",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 12.75,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-08",
+      "quantity": 5,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-415",
+    "unit": "PCE"
+   },
+   {
+    "description": "Check valve DN32",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 31.4,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-08",
+      "quantity": 50,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-230",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "match"
+ },
+ "prompt": "<message>\nFrom: Sales Team <sales@hollis-fluid.example>\nSubject: RE: PO 4500010034\n\nHello,\n\nwe confirm your purchase order 4500010034 as placed. Our order acknowledgement number is HFS-5535.\n\nBest regards\nSales Team\nHollis Fluid Systems\n\n-----Original Message-----\nPurchase order 4500010034 of 13 Jan 2027\nLine 10  HF-415  Pressure gauge 0-16 bar  quantity 5 PCE  price EUR 12.75  delivery 2027-02-08\nLine 20  HF-230  Check valve DN32  quantity 50 PCE  price EUR 31.40  delivery 2027-02-08\n</message>\n\nOur purchase order 4500010034 in the ERP (supplier S500):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"HF-415\",\n  \"description\": \"Pressure gauge 0-16 bar\",\n  \"unit\": \"PCE\",\n  \"quantity\": 5.0,\n  \"net_price_per_unit\": 12.75,\n  \"requested_delivery\": \"2027-02-08\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"HF-230\",\n  \"description\": \"Check valve DN32\",\n  \"unit\": \"PCE\",\n  \"quantity\": 50.0,\n  \"net_price_per_unit\": 31.4,\n  \"requested_delivery\": \"2027-02-08\"\n }\n]\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "run": 1,
+ "variant": "anchored"
+}

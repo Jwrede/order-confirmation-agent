@@ -1,0 +1,65 @@
+{
+ "case": "C038",
+ "cost_usd": 0.00079606,
+ "duration_ms": 5048,
+ "effort": null,
+ "key": "84edd92004512b2e",
+ "model": "haiku",
+ "output": {
+  "document_number": "HFS-5547",
+  "lines": [
+   {
+    "description": "Solenoid valve 24 V DC",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 64,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-01-28",
+      "quantity": 12,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-702",
+    "unit": "PCE"
+   },
+   {
+    "description": "Hose assembly 1/2 in 2 m",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 19.8,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-01-28",
+      "quantity": 20,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-520",
+    "unit": "PCE"
+   },
+   {
+    "description": "Ball valve DN25 PN40",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 23.9,
+    "price_unit": 1,
+    "schedule": [],
+    "status": "rejected",
+    "supplier_part_no": "HF-110",
+    "unit": "PCE"
+   }
+  ]
+ },
+ "prompt": "<message>\nFrom: Sales Team <sales@hollis-fluid.example>\nSubject: RE: PO 4500010038\n\nHello,\n\nwe confirm your purchase order 4500010038 with the following changes (order acknowledgement HFS-5547):\n\n- Line 30: this item is no longer available, we cannot deliver it.\n\nAll other lines as ordered.\n\nBest regards\nSales Team\nHollis Fluid Systems\n\n-----Original Message-----\nPurchase order 4500010038 of 04 Jan 2027\nLine 10  HF-702  Solenoid valve 24 V DC  quantity 12 PCE  price EUR 64.00  delivery 2027-01-28\nLine 20  HF-520  Hose assembly 1/2 in 2 m  quantity 20 PCE  price EUR 19.80  delivery 2027-01-28\nLine 30  HF-110  Ball valve DN25 PN40  quantity 10 PCE  price EUR 23.90  delivery 2027-01-28\n</message>\n\nOur purchase order 4500010038 in the ERP (supplier S500):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"HF-702\",\n  \"description\": \"Solenoid valve 24 V DC\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"HF-520\",\n  \"description\": \"Hose assembly 1/2 in 2 m\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"HF-110\",\n  \"description\": \"Ball valve DN25 PN40\",\n  \"unit\": \"PCE\"\n }\n]\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "variant": "blind"
+}

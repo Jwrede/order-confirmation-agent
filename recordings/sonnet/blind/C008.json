@@ -1,0 +1,54 @@
+{
+ "case": "C008",
+ "cost_usd": 0.0080615,
+ "duration_ms": 2081,
+ "effort": null,
+ "key": "2f33c2265390345e",
+ "model": "sonnet",
+ "output": {
+  "document_number": "AB-27-00461",
+  "lines": [
+   {
+    "description": "Lagerbock UCP 205",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 17.45,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-05",
+      "quantity": 25,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "KA-3305",
+    "unit": "PCE"
+   },
+   {
+    "description": "Kupplung elastisch D40",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 39.06,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-02",
+      "quantity": 12,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "KA-1102",
+    "unit": "PCE"
+   }
+  ]
+ },
+ "prompt": "<message>\nVon: Auftragsabwicklung <ab@kessler-antriebe.example>\nBetreff: Auftragsbestaetigung AB-27-00461 zu Ihrer Bestellung 4500010008\n\nSehr geehrte Damen und Herren,\n\nanbei unsere Auftragsbestaetigung.\n\nAUFTRAGSBESTAETIGUNG Nr. AB-27-00461                 Datum: 09.01.2027\nIhre Bestellung: 4500010008 vom 08.01.2027\n\nPos  Ihre Pos  Artikel-Nr.  Bezeichnung                          Menge ME   Preis/ME EUR  Liefertermin\n1    10        KA-3305      Lagerbock UCP 205                       25 Stk         17,45  05.02.2027\n2    20        KA-1102      Kupplung elastisch D40                  12 Stk         39,06  02.02.2027\n\nLieferung frei Haus, Zahlungsbedingungen: 30 Tage netto.\nEs gelten unsere Allgemeinen Geschaeftsbedingungen.\n\nMit freundlichen Gruessen\nAuftragsabwicklung\nKessler Antriebstechnik GmbH\n</message>\n\nOur purchase order 4500010008 in the ERP (supplier S100):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"KA-3305\",\n  \"description\": \"Lagerbock UCP 205\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"KA-1102\",\n  \"description\": \"Kupplung elastisch D40\",\n  \"unit\": \"PCE\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "variant": "blind"
+}

@@ -1,0 +1,73 @@
+{
+ "case": "C075",
+ "cost_usd": 0.011321499999999998,
+ "duration_ms": 4209,
+ "effort": null,
+ "key": "c4d2861f0037a36c",
+ "model": "sonnet",
+ "output": {
+  "document_number": "HFS-5562",
+  "lines": [
+   {
+    "description": "Pressure gauge 0-16 bar",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 12.75,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-01",
+      "quantity": 50,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-415",
+    "unit": "PCE"
+   },
+   {
+    "description": "Hose assembly 1/2 in 2 m",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": null,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-08",
+      "quantity": 50,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-520",
+    "unit": "PCE"
+   },
+   {
+    "description": "Filter element 25 micron",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 8.4,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-08",
+      "quantity": 5,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-610",
+    "unit": "PCE"
+   }
+  ]
+ },
+ "prompt": "<message>\nFrom: Sales Team <sales@hollis-fluid.example>\nSubject: RE: PO 4500010075\n\nHello,\n\nwe confirm your purchase order 4500010075 with the following changes (order acknowledgement HFS-5562):\n\n- Line 20: the price is according to our 2027 price list.\n\nAll other lines as ordered.\n\nBest regards\nSales Team\nHollis Fluid Systems\n\n-----Original Message-----\nPurchase order 4500010075 of 04 Jan 2027\nLine 10  HF-415  Pressure gauge 0-16 bar  quantity 50 PCE  price EUR 12.75  delivery 2027-02-01\nLine 20  HF-520  Hose assembly 1/2 in 2 m  quantity 50 PCE  price EUR 19.80  delivery 2027-02-08\nLine 30  HF-610  Filter element 25 micron  quantity 5 PCE  price EUR 8.40  delivery 2027-02-08\n</message>\n\nOur purchase order 4500010075 in the ERP (supplier S500):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"HF-415\",\n  \"description\": \"Pressure gauge 0-16 bar\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"HF-520\",\n  \"description\": \"Hose assembly 1/2 in 2 m\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"HF-610\",\n  \"description\": \"Filter element 25 micron\",\n  \"unit\": \"PCE\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "run": 1,
+ "variant": "blind"
+}

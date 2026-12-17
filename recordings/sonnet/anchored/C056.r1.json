@@ -1,0 +1,77 @@
+{
+ "case": "C056",
+ "cost_usd": 0.012646899999999999,
+ "duration_ms": 4374,
+ "effort": null,
+ "key": "c7f1865c32c17ccb",
+ "model": "sonnet",
+ "output": {
+  "deviations": [
+   "Item 30: no price stated, only \"price of our frame agreement\"; cannot be verified against the order price of EUR 57.30 per unit."
+  ],
+  "document_number": "OA-77929",
+  "lines": [
+   {
+    "description": "Proximity sensor M12",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 18.6,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-09",
+      "quantity": 10,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "NL-3410",
+    "unit": "PCE"
+   },
+   {
+    "description": "Power supply 24 V 5 A",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 42.1,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-09",
+      "quantity": 50,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "NL-5002",
+    "unit": "PCE"
+   },
+   {
+    "description": "Signal tower LED 3-tier",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": null,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-09",
+      "quantity": 100,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "NL-6120",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "deviation"
+ },
+ "prompt": "<message>\nFrom: Order Desk <orders@nordlicht-electronics.example>\nSubject: RE: Purchase order 4500010056 - order acknowledgement OA-77929\n\nDear purchasing team,\n\nthank you for your purchase order 4500010056 dated 08 Jan 2027. We acknowledge it under our reference OA-77929 as follows:\n\n- Your line 10: 10 pcs NL-3410 (Proximity sensor M12) at EUR 18.60 per unit, delivery 09 Feb 2027\n- Your line 20: 50 pcs NL-5002 (Power supply 24 V 5 A) at EUR 42.10 per unit, delivery 09 Feb 2027\n- Your line 30: 100 pcs NL-6120 (Signal tower LED 3-tier) at the price of our frame agreement, delivery 09 Feb 2027\n\nKind regards\nOrder Desk\nNordlicht Electronics Ltd\n</message>\n\nOur purchase order 4500010056 in the ERP (supplier S200):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"NL-3410\",\n  \"description\": \"Proximity sensor M12\",\n  \"unit\": \"PCE\",\n  \"quantity\": 10.0,\n  \"net_price_per_unit\": 18.6,\n  \"requested_delivery\": \"2027-02-09\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"NL-5002\",\n  \"description\": \"Power supply 24 V 5 A\",\n  \"unit\": \"PCE\",\n  \"quantity\": 50.0,\n  \"net_price_per_unit\": 42.1,\n  \"requested_delivery\": \"2027-02-09\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"NL-6120\",\n  \"description\": \"Signal tower LED 3-tier\",\n  \"unit\": \"PCE\",\n  \"quantity\": 100.0,\n  \"net_price_per_unit\": 57.3,\n  \"requested_delivery\": \"2027-02-09\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "run": 1,
+ "variant": "anchored"
+}

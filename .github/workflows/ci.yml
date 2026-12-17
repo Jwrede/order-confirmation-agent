@@ -1,0 +1,45 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "37 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: CAP purchasing service (npm ci)
+        working-directory: cap
+        run: npm ci --no-audit --no-fund
+      - run: pip install -e .[dev]
+      - name: cases and ERP seed data are generated deterministically
+        run: |
+          python eval/make_cases.py
+          git diff --exit-code -- data cap/db/data
+      - name: tests (evidence check, policy, ERP rules and roles over OData, replay)
+        run: OCA_REQUIRE_CAP=1 pytest -v
+      - name: measurement replay against the CAP service reproduces the committed results
+        run: |
+          oca measure --out /tmp/results
+          diff -ru results /tmp/results
+      - name: README tables match the results
+        run: |
+          oca report > /tmp/report.md
+          python scripts/check_readme.py /tmp/report.md
+      - name: example (clean and deviating confirmation, review queue, buyer decision)
+        run: scripts/example.sh

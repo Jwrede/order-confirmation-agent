@@ -1,0 +1,74 @@
+{
+ "case": "C082",
+ "cost_usd": 0.0009315,
+ "duration_ms": 5509,
+ "effort": null,
+ "key": "034eb24c59e1f75f",
+ "model": "haiku",
+ "output": {
+  "deviations": [],
+  "document_number": "GS/AB/27/140",
+  "lines": [
+   {
+    "description": "Traeger HEA 80",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 24.7,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-12",
+      "quantity": 20,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-TR-80",
+    "unit": "MTR"
+   },
+   {
+    "description": "Rohr 48,3x2,6 verzinkt",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 11.3,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-19",
+      "quantity": 12,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-RO-48",
+    "unit": "MTR"
+   },
+   {
+    "description": "Halteblech gekantet",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 9.6,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-19",
+      "quantity": 10,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-HA-12",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "match"
+ },
+ "prompt": "<message>\nVon: Buero <buero@gerber-metallbau.example>\nBetreff: Ihre Bestellung 4500010082\n\nGerber & Sohn Metallbau GmbH - Auftragsbestaetigung\n\nUnser Zeichen: GS/AB/27/140        Ihr Zeichen: Bestellung 4500010082\n\nWir bestaetigen dankend:\n\nIhre Position 10 - Art. GS-TR-80 Traeger HEA 80\n   Menge: 20 lfm   Einzelpreis: 24,70 EUR   Liefertermin: 12.02.\n\nIhre Position 20 - Art. GS-RO-48 Rohr 48,3x2,6 verzinkt\n   Menge: 12 lfm   Einzelpreis: 11,30 EUR   Liefertermin: 19.02.\n\nIhre Position 30 - Art. GS-HA-12 Halteblech gekantet\n   Menge: 10 Stueck   Einzelpreis: 9,60 EUR   Liefertermin: 19.02.\n\nMit freundlichen Gruessen\nGerber & Sohn Metallbau GmbH\n</message>\n\nOur purchase order 4500010082 in the ERP (supplier S600):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"GS-TR-80\",\n  \"description\": \"Traeger HEA 80\",\n  \"unit\": \"MTR\",\n  \"quantity\": 20.0,\n  \"net_price_per_unit\": 24.7,\n  \"requested_delivery\": \"2027-02-12\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"GS-RO-48\",\n  \"description\": \"Rohr 48,3x2,6 verzinkt\",\n  \"unit\": \"MTR\",\n  \"quantity\": 12.0,\n  \"net_price_per_unit\": 11.3,\n  \"requested_delivery\": \"2027-02-19\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"GS-HA-12\",\n  \"description\": \"Halteblech gekantet\",\n  \"unit\": \"PCE\",\n  \"quantity\": 10.0,\n  \"net_price_per_unit\": 9.6,\n  \"requested_delivery\": \"2027-02-19\"\n }\n]\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "variant": "anchored"
+}

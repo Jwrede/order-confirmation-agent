@@ -1,0 +1,56 @@
+{
+ "case": "C001",
+ "cost_usd": 0.015148,
+ "duration_ms": 2610,
+ "effort": null,
+ "key": "02a6fc98cd8d262c",
+ "model": "sonnet",
+ "output": {
+  "deviations": [],
+  "document_number": "AB-27-00412",
+  "lines": [
+   {
+    "description": "Lagerbock UCP 205",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 17.45,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-03",
+      "quantity": 5,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "KA-3305",
+    "unit": "PCE"
+   },
+   {
+    "description": "Zahnriemen HTD 8M-1200",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 61.2,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-03",
+      "quantity": 40,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "KA-2210",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "match"
+ },
+ "prompt": "<message>\nVon: Auftragsabwicklung <ab@kessler-antriebe.example>\nBetreff: Auftragsbestaetigung AB-27-00412 zu Ihrer Bestellung 4500010001\n\nSehr geehrte Damen und Herren,\n\nanbei unsere Auftragsbestaetigung.\n\nAUFTRAGSBESTAETIGUNG Nr. AB-27-00412                 Datum: 12.01.2027\nIhre Bestellung: 4500010001 vom 09.01.2027\n\nPos  Ihre Pos  Artikel-Nr.  Bezeichnung                          Menge ME   Preis/ME EUR  Liefertermin\n1    10        KA-3305      Lagerbock UCP 205                        5 Stk         17,45  03.02.2027\n2    20        KA-2210      Zahnriemen HTD 8M-1200                  40 Stk         61,20  03.02.2027\n\nLieferung frei Haus, Zahlungsbedingungen: 30 Tage netto.\nEs gelten unsere Allgemeinen Geschaeftsbedingungen.\n\nMit freundlichen Gruessen\nAuftragsabwicklung\nKessler Antriebstechnik GmbH\n</message>\n\nOur purchase order 4500010001 in the ERP (supplier S100):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"KA-3305\",\n  \"description\": \"Lagerbock UCP 205\",\n  \"unit\": \"PCE\",\n  \"quantity\": 5.0,\n  \"net_price_per_unit\": 17.45,\n  \"requested_delivery\": \"2027-02-03\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"KA-2210\",\n  \"description\": \"Zahnriemen HTD 8M-1200\",\n  \"unit\": \"PCE\",\n  \"quantity\": 40.0,\n  \"net_price_per_unit\": 61.2,\n  \"requested_delivery\": \"2027-02-03\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "variant": "anchored"
+}

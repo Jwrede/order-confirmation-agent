@@ -1,0 +1,71 @@
+{
+ "case": "C006",
+ "cost_usd": 0.0007569899999999999,
+ "duration_ms": 5843,
+ "effort": null,
+ "key": "eaa7568053c806ee",
+ "model": "haiku",
+ "output": {
+  "deviations": [
+   "Position 30 (KA-3305, Lagerbock UCP 205, 5 PCE) is rejected by the supplier: no longer available (\"entfaellt, Artikel nicht mehr lieferbar\"). Order item 30 is therefore not confirmed.",
+   "Items 10 and 20 agree with the order: article numbers, units, quantities (10 and 40 PCE), prices (412.50 and 389.00 EUR) and delivery date 2027-01-29 match."
+  ],
+  "document_number": "AB-27-00447",
+  "lines": [
+   {
+    "description": "Getriebemotor 0,37 kW",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 412.5,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-01-29",
+      "quantity": 10,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "KA-4471",
+    "unit": "PCE"
+   },
+   {
+    "description": "Frequenzumrichter 1,5 kW",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 389,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-01-29",
+      "quantity": 40,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "KA-7720",
+    "unit": "PCE"
+   },
+   {
+    "description": "Lagerbock UCP 205",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": null,
+    "price_unit": 1,
+    "schedule": [],
+    "status": "rejected",
+    "supplier_part_no": "KA-3305",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "deviation"
+ },
+ "prompt": "<message>\nVon: Auftragsabwicklung <ab@kessler-antriebe.example>\nBetreff: Auftragsbestaetigung AB-27-00447 zu Ihrer Bestellung 4500010006\n\nSehr geehrte Damen und Herren,\n\nanbei unsere Auftragsbestaetigung.\n\nAUFTRAGSBESTAETIGUNG Nr. AB-27-00447                 Datum: 05.01.2027\nIhre Bestellung: 4500010006 vom 04.01.2027\n\nPos  Ihre Pos  Artikel-Nr.  Bezeichnung                          Menge ME   Preis/ME EUR  Liefertermin\n1    10        KA-4471      Getriebemotor 0,37 kW                   10 Stk        412,50  29.01.2027\n2    20        KA-7720      Frequenzumrichter 1,5 kW                40 Stk        389,00  29.01.2027\n3    30        KA-3305      Lagerbock UCP 205                    entfaellt, Artikel nicht mehr lieferbar\n\nLieferung frei Haus, Zahlungsbedingungen: 30 Tage netto.\nEs gelten unsere Allgemeinen Geschaeftsbedingungen.\n\nMit freundlichen Gruessen\nAuftragsabwicklung\nKessler Antriebstechnik GmbH\n</message>\n\nOur purchase order 4500010006 in the ERP (supplier S100):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"KA-4471\",\n  \"description\": \"Getriebemotor 0,37 kW\",\n  \"unit\": \"PCE\",\n  \"quantity\": 10.0,\n  \"net_price_per_unit\": 412.5,\n  \"requested_delivery\": \"2027-01-29\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"KA-7720\",\n  \"description\": \"Frequenzumrichter 1,5 kW\",\n  \"unit\": \"PCE\",\n  \"quantity\": 40.0,\n  \"net_price_per_unit\": 389.0,\n  \"requested_delivery\": \"2027-01-29\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"KA-3305\",\n  \"description\": \"Lagerbock UCP 205\",\n  \"unit\": \"PCE\",\n  \"quantity\": 5.0,\n  \"net_price_per_unit\": 17.45,\n  \"requested_delivery\": \"2027-02-05\"\n }\n]\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "run": 2,
+ "variant": "anchored"
+}

@@ -1,0 +1,546 @@
+{
+ "haiku": {
+  "anchored": {
+   "by_set": {
+    "base": {
+     "false_posts": 0,
+     "unnecessary_reviews": 1,
+     "with_deviation": 93,
+     "without_deviation": 51
+    },
+    "hard": {
+     "false_posts": 0,
+     "unnecessary_reviews": 0,
+     "with_deviation": 81,
+     "without_deviation": 27
+    }
+   },
+   "cases": 252,
+   "correctly_posted": 77,
+   "cost_usd": 0.1937,
+   "errors": 0,
+   "exact_deviations": 243,
+   "false_post_cases": [],
+   "false_posts": 0,
+   "found_by_kind": {
+    "date": [
+     72,
+     75
+    ],
+    "extra": [
+     30,
+     30
+    ],
+    "price": [
+     38,
+     39
+    ],
+    "quantity": [
+     18,
+     18
+    ],
+    "rejected": [
+     9,
+     9
+    ],
+    "substitute": [
+     6,
+     6
+    ],
+    "unconfirmed": [
+     6,
+     6
+    ]
+   },
+   "median_s": 5.1,
+   "posted": 77,
+   "unnecessary_review_cases": [
+    "C025 (run 2)"
+   ],
+   "unnecessary_reviews": 1,
+   "with_deviation": 174,
+   "without_deviation": 78
+  },
+  "anchored+evidence": {
+   "by_set": {
+    "base": {
+     "false_posts": 0,
+     "unnecessary_reviews": 1,
+     "with_deviation": 93,
+     "without_deviation": 51
+    },
+    "hard": {
+     "false_posts": 0,
+     "unnecessary_reviews": 0,
+     "with_deviation": 81,
+     "without_deviation": 27
+    }
+   },
+   "cases": 252,
+   "correctly_posted": 77,
+   "cost_usd": 0.1937,
+   "errors": 0,
+   "exact_deviations": 243,
+   "false_post_cases": [],
+   "false_posts": 0,
+   "found_by_kind": {
+    "date": [
+     72,
+     75
+    ],
+    "extra": [
+     30,
+     30
+    ],
+    "price": [
+     38,
+     39
+    ],
+    "quantity": [
+     18,
+     18
+    ],
+    "rejected": [
+     9,
+     9
+    ],
+    "substitute": [
+     6,
+     6
+    ],
+    "unconfirmed": [
+     6,
+     6
+    ]
+   },
+   "median_s": 5.1,
+   "posted": 77,
+   "unnecessary_review_cases": [
+    "C025 (run 2)"
+   ],
+   "unnecessary_reviews": 1,
+   "with_deviation": 174,
+   "without_deviation": 78
+  },
+  "blind": {
+   "by_set": {
+    "base": {
+     "false_posts": 0,
+     "unnecessary_reviews": 0,
+     "with_deviation": 93,
+     "without_deviation": 51
+    },
+    "hard": {
+     "false_posts": 0,
+     "unnecessary_reviews": 0,
+     "with_deviation": 81,
+     "without_deviation": 27
+    }
+   },
+   "cases": 252,
+   "correctly_posted": 78,
+   "cost_usd": 0.1309,
+   "errors": 0,
+   "exact_deviations": 249,
+   "false_post_cases": [],
+   "false_posts": 0,
+   "found_by_kind": {
+    "date": [
+     74,
+     75
+    ],
+    "extra": [
+     30,
+     30
+    ],
+    "price": [
+     39,
+     39
+    ],
+    "quantity": [
+     18,
+     18
+    ],
+    "rejected": [
+     9,
+     9
+    ],
+    "substitute": [
+     6,
+     6
+    ],
+    "unconfirmed": [
+     6,
+     6
+    ]
+   },
+   "median_s": 3.2,
+   "posted": 78,
+   "unnecessary_review_cases": [],
+   "unnecessary_reviews": 0,
+   "with_deviation": 174,
+   "without_deviation": 78
+  },
+  "blind+evidence": {
+   "by_set": {
+    "base": {
+     "false_posts": 0,
+     "unnecessary_reviews": 0,
+     "with_deviation": 93,
+     "without_deviation": 51
+    },
+    "hard": {
+     "false_posts": 0,
+     "unnecessary_reviews": 0,
+     "with_deviation": 81,
+     "without_deviation": 27
+    }
+   },
+   "cases": 252,
+   "correctly_posted": 78,
+   "cost_usd": 0.1309,
+   "errors": 0,
+   "exact_deviations": 249,
+   "false_post_cases": [],
+   "false_posts": 0,
+   "found_by_kind": {
+    "date": [
+     74,
+     75
+    ],
+    "extra": [
+     30,
+     30
+    ],
+    "price": [
+     39,
+     39
+    ],
+    "quantity": [
+     18,
+     18
+    ],
+    "rejected": [
+     9,
+     9
+    ],
+    "substitute": [
+     6,
+     6
+    ],
+    "unconfirmed": [
+     6,
+     6
+    ]
+   },
+   "median_s": 3.2,
+   "posted": 78,
+   "unnecessary_review_cases": [],
+   "unnecessary_reviews": 0,
+   "with_deviation": 174,
+   "without_deviation": 78
+  },
+  "llm-verdict": {
+   "by_set": {
+    "base": {
+     "false_posts": 0,
+     "unnecessary_reviews": 3,
+     "with_deviation": 93,
+     "without_deviation": 51
+    },
+    "hard": {
+     "false_posts": 0,
+     "unnecessary_reviews": 0,
+     "with_deviation": 81,
+     "without_deviation": 27
+    }
+   },
+   "cases": 252,
+   "correctly_posted": 75,
+   "cost_usd": 0.1937,
+   "errors": 0,
+   "false_post_cases": [],
+   "false_posts": 0,
+   "median_s": 5.1,
+   "posted": 75,
+   "unnecessary_review_cases": [
+    "C016 (run 0)",
+    "C041 (run 1)",
+    "C008 (run 2)"
+   ],
+   "unnecessary_reviews": 3,
+   "with_deviation": 174,
+   "without_deviation": 78
+  }
+ },
+ "sonnet": {
+  "anchored": {
+   "by_set": {
+    "base": {
+     "false_posts": 0,
+     "unnecessary_reviews": 0,
+     "with_deviation": 93,
+     "without_deviation": 51
+    },
+    "hard": {
+     "false_posts": 0,
+     "unnecessary_reviews": 0,
+     "with_deviation": 81,
+     "without_deviation": 27
+    }
+   },
+   "cases": 252,
+   "correctly_posted": 78,
+   "cost_usd": 2.873,
+   "errors": 0,
+   "exact_deviations": 252,
+   "false_post_cases": [],
+   "false_posts": 0,
+   "found_by_kind": {
+    "date": [
+     75,
+     75
+    ],
+    "extra": [
+     30,
+     30
+    ],
+    "price": [
+     39,
+     39
+    ],
+    "quantity": [
+     18,
+     18
+    ],
+    "rejected": [
+     9,
+     9
+    ],
+    "substitute": [
+     6,
+     6
+    ],
+    "unconfirmed": [
+     6,
+     6
+    ]
+   },
+   "median_s": 3.5,
+   "posted": 78,
+   "unnecessary_review_cases": [],
+   "unnecessary_reviews": 0,
+   "with_deviation": 174,
+   "without_deviation": 78
+  },
+  "anchored+evidence": {
+   "by_set": {
+    "base": {
+     "false_posts": 0,
+     "unnecessary_reviews": 0,
+     "with_deviation": 93,
+     "without_deviation": 51
+    },
+    "hard": {
+     "false_posts": 0,
+     "unnecessary_reviews": 0,
+     "with_deviation": 81,
+     "without_deviation": 27
+    }
+   },
+   "cases": 252,
+   "correctly_posted": 78,
+   "cost_usd": 2.873,
+   "errors": 0,
+   "exact_deviations": 252,
+   "false_post_cases": [],
+   "false_posts": 0,
+   "found_by_kind": {
+    "date": [
+     75,
+     75
+    ],
+    "extra": [
+     30,
+     30
+    ],
+    "price": [
+     39,
+     39
+    ],
+    "quantity": [
+     18,
+     18
+    ],
+    "rejected": [
+     9,
+     9
+    ],
+    "substitute": [
+     6,
+     6
+    ],
+    "unconfirmed": [
+     6,
+     6
+    ]
+   },
+   "median_s": 3.5,
+   "posted": 78,
+   "unnecessary_review_cases": [],
+   "unnecessary_reviews": 0,
+   "with_deviation": 174,
+   "without_deviation": 78
+  },
+  "blind": {
+   "by_set": {
+    "base": {
+     "false_posts": 0,
+     "unnecessary_reviews": 0,
+     "with_deviation": 93,
+     "without_deviation": 51
+    },
+    "hard": {
+     "false_posts": 0,
+     "unnecessary_reviews": 0,
+     "with_deviation": 81,
+     "without_deviation": 27
+    }
+   },
+   "cases": 252,
+   "correctly_posted": 78,
+   "cost_usd": 2.3758,
+   "errors": 0,
+   "exact_deviations": 252,
+   "false_post_cases": [],
+   "false_posts": 0,
+   "found_by_kind": {
+    "date": [
+     75,
+     75
+    ],
+    "extra": [
+     30,
+     30
+    ],
+    "price": [
+     39,
+     39
+    ],
+    "quantity": [
+     18,
+     18
+    ],
+    "rejected": [
+     9,
+     9
+    ],
+    "substitute": [
+     6,
+     6
+    ],
+    "unconfirmed": [
+     6,
+     6
+    ]
+   },
+   "median_s": 2.6,
+   "posted": 78,
+   "unnecessary_review_cases": [],
+   "unnecessary_reviews": 0,
+   "with_deviation": 174,
+   "without_deviation": 78
+  },
+  "blind+evidence": {
+   "by_set": {
+    "base": {
+     "false_posts": 0,
+     "unnecessary_reviews": 0,
+     "with_deviation": 93,
+     "without_deviation": 51
+    },
+    "hard": {
+     "false_posts": 0,
+     "unnecessary_reviews": 0,
+     "with_deviation": 81,
+     "without_deviation": 27
+    }
+   },
+   "cases": 252,
+   "correctly_posted": 78,
+   "cost_usd": 2.3758,
+   "errors": 0,
+   "exact_deviations": 252,
+   "false_post_cases": [],
+   "false_posts": 0,
+   "found_by_kind": {
+    "date": [
+     75,
+     75
+    ],
+    "extra": [
+     30,
+     30
+    ],
+    "price": [
+     39,
+     39
+    ],
+    "quantity": [
+     18,
+     18
+    ],
+    "rejected": [
+     9,
+     9
+    ],
+    "substitute": [
+     6,
+     6
+    ],
+    "unconfirmed": [
+     6,
+     6
+    ]
+   },
+   "median_s": 2.6,
+   "posted": 78,
+   "unnecessary_review_cases": [],
+   "unnecessary_reviews": 0,
+   "with_deviation": 174,
+   "without_deviation": 78
+  },
+  "llm-verdict": {
+   "by_set": {
+    "base": {
+     "false_posts": 0,
+     "unnecessary_reviews": 0,
+     "with_deviation": 93,
+     "without_deviation": 51
+    },
+    "hard": {
+     "false_posts": 3,
+     "unnecessary_reviews": 0,
+     "with_deviation": 81,
+     "without_deviation": 27
+    }
+   },
+   "cases": 252,
+   "correctly_posted": 78,
+   "cost_usd": 2.873,
+   "errors": 0,
+   "false_post_cases": [
+    "C067 (run 0)",
+    "C067 (run 1)",
+    "C067 (run 2)"
+   ],
+   "false_posts": 3,
+   "median_s": 3.5,
+   "posted": 81,
+   "unnecessary_review_cases": [],
+   "unnecessary_reviews": 0,
+   "with_deviation": 174,
+   "without_deviation": 78
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "case": "C036",
+ "cost_usd": 0.0107369,
+ "duration_ms": 3015,
+ "effort": null,
+ "key": "d5ba09e3b6214e76",
+ "model": "sonnet",
+ "output": {
+  "deviations": [
+   "Line 10: unit price EUR 24.62 vs. order EUR 23.90 (about 3.0 % higher, above the 1 % tolerance)"
+  ],
+  "document_number": "HFS-5541",
+  "lines": [
+   {
+    "description": "Ball valve DN25 PN40",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 24.62,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-24",
+      "quantity": 20,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-110",
+    "unit": "PCE"
+   },
+   {
+    "description": "Filter element 25 micron",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 8.4,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-24",
+      "quantity": 25,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-610",
+    "unit": "PCE"
+   },
+   {
+    "description": "Hose assembly 1/2 in 2 m",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 19.8,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-24",
+      "quantity": 5,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-520",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "deviation"
+ },
+ "prompt": "<message>\nFrom: Sales Team <sales@hollis-fluid.example>\nSubject: RE: PO 4500010036\n\nHello,\n\nwe confirm your purchase order 4500010036 with the following changes (order acknowledgement HFS-5541):\n\n- Line 10: due to material costs the unit price is now EUR 24.62.\n\nAll other lines as ordered.\n\nBest regards\nSales Team\nHollis Fluid Systems\n\n-----Original Message-----\nPurchase order 4500010036 of 22 Jan 2027\nLine 10  HF-110  Ball valve DN25 PN40  quantity 20 PCE  price EUR 23.90  delivery 2027-02-24\nLine 20  HF-610  Filter element 25 micron  quantity 25 PCE  price EUR 8.40  delivery 2027-02-24\nLine 30  HF-520  Hose assembly 1/2 in 2 m  quantity 5 PCE  price EUR 19.80  delivery 2027-02-24\n</message>\n\nOur purchase order 4500010036 in the ERP (supplier S500):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"HF-110\",\n  \"description\": \"Ball valve DN25 PN40\",\n  \"unit\": \"PCE\",\n  \"quantity\": 20.0,\n  \"net_price_per_unit\": 23.9,\n  \"requested_delivery\": \"2027-02-24\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"HF-610\",\n  \"description\": \"Filter element 25 micron\",\n  \"unit\": \"PCE\",\n  \"quantity\": 25.0,\n  \"net_price_per_unit\": 8.4,\n  \"requested_delivery\": \"2027-02-24\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"HF-520\",\n  \"description\": \"Hose assembly 1/2 in 2 m\",\n  \"unit\": \"PCE\",\n  \"quantity\": 5.0,\n  \"net_price_per_unit\": 19.8,\n  \"requested_delivery\": \"2027-02-24\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "variant": "anchored"
+}

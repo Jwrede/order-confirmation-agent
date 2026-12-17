@@ -1,0 +1,75 @@
+{
+ "case": "C033",
+ "cost_usd": 0.009922899999999998,
+ "duration_ms": 2780,
+ "effort": null,
+ "key": "dad784380818230a",
+ "model": "sonnet",
+ "output": {
+  "deviations": [],
+  "document_number": "HFS-5532",
+  "lines": [
+   {
+    "description": "Solenoid valve 24 V DC",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 64,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-16",
+      "quantity": 50,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-702",
+    "unit": "PCE"
+   },
+   {
+    "description": "Check valve DN32",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 31.4,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-23",
+      "quantity": 40,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-230",
+    "unit": "PCE"
+   },
+   {
+    "description": "Filter element 25 micron",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 8.4,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-23",
+      "quantity": 10,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-610",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "match"
+ },
+ "prompt": "<message>\nFrom: Sales Team <sales@hollis-fluid.example>\nSubject: RE: PO 4500010033\n\nHello,\n\nwe confirm your purchase order 4500010033 as placed. Our order acknowledgement number is HFS-5532.\n\nBest regards\nSales Team\nHollis Fluid Systems\n\n-----Original Message-----\nPurchase order 4500010033 of 17 Jan 2027\nLine 10  HF-702  Solenoid valve 24 V DC  quantity 50 PCE  price EUR 64.00  delivery 2027-02-16\nLine 20  HF-230  Check valve DN32  quantity 40 PCE  price EUR 31.40  delivery 2027-02-23\nLine 30  HF-610  Filter element 25 micron  quantity 10 PCE  price EUR 8.40  delivery 2027-02-23\n</message>\n\nOur purchase order 4500010033 in the ERP (supplier S500):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"HF-702\",\n  \"description\": \"Solenoid valve 24 V DC\",\n  \"unit\": \"PCE\",\n  \"quantity\": 50.0,\n  \"net_price_per_unit\": 64.0,\n  \"requested_delivery\": \"2027-02-16\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"HF-230\",\n  \"description\": \"Check valve DN32\",\n  \"unit\": \"PCE\",\n  \"quantity\": 40.0,\n  \"net_price_per_unit\": 31.4,\n  \"requested_delivery\": \"2027-02-23\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"HF-610\",\n  \"description\": \"Filter element 25 micron\",\n  \"unit\": \"PCE\",\n  \"quantity\": 10.0,\n  \"net_price_per_unit\": 8.4,\n  \"requested_delivery\": \"2027-02-23\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "run": 1,
+ "variant": "anchored"
+}

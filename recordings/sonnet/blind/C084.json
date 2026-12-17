@@ -1,0 +1,90 @@
+{
+ "case": "C084",
+ "cost_usd": 0.0131775,
+ "duration_ms": 4628,
+ "effort": null,
+ "key": "c2ee9995a38a3082",
+ "model": "sonnet",
+ "output": {
+  "document_number": "GS/AB/27/144",
+  "lines": [
+   {
+    "description": "Traeger HEA 80",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 24.7,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-09",
+      "quantity": 12,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-TR-80",
+    "unit": "MTR"
+   },
+   {
+    "description": "Rohr 48,3x2,6 verzinkt",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 11.3,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-16",
+      "quantity": 40,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-RO-48",
+    "unit": "MTR"
+   },
+   {
+    "description": "Winkelkonsole verzinkt 50 mm",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 14.2,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-16",
+      "quantity": 25,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-WK-50",
+    "unit": "PCE"
+   },
+   {
+    "description": "Materialteuerungszuschlag 3,5 % auf alle Positionen",
+    "discount_percent": 0,
+    "po_item": null,
+    "price": null,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 1,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "",
+    "unit": "PCE"
+   }
+  ]
+ },
+ "prompt": "<message>\nVon: Buero <buero@gerber-metallbau.example>\nBetreff: Ihre Bestellung 4500010084\n\nGerber & Sohn Metallbau GmbH - Auftragsbestaetigung\n\nUnser Zeichen: GS/AB/27/144        Ihr Zeichen: Bestellung 4500010084\n\nWir bestaetigen dankend:\n\nIhre Position 10 - Art. GS-TR-80 Traeger HEA 80\n   Menge: 12 lfm   Einzelpreis: 24,70 EUR   Liefertermin: 09.02.2027\n\nIhre Position 20 - Art. GS-RO-48 Rohr 48,3x2,6 verzinkt\n   Menge: 40 lfm   Einzelpreis: 11,30 EUR   Liefertermin: 16.02.2027\n\nIhre Position 30 - Art. GS-WK-50 Winkelkonsole verzinkt 50 mm\n   Menge: 25 Stueck   Einzelpreis: 14,20 EUR   Liefertermin: 16.02.2027\n\nZuzueglich Materialteuerungszuschlag 3,5 % auf alle Positionen.\n\nMit freundlichen Gruessen\nGerber & Sohn Metallbau GmbH\n</message>\n\nOur purchase order 4500010084 in the ERP (supplier S600):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"GS-TR-80\",\n  \"description\": \"Traeger HEA 80\",\n  \"unit\": \"MTR\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"GS-RO-48\",\n  \"description\": \"Rohr 48,3x2,6 verzinkt\",\n  \"unit\": \"MTR\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"GS-WK-50\",\n  \"description\": \"Winkelkonsole verzinkt 50 mm\",\n  \"unit\": \"PCE\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "variant": "blind"
+}

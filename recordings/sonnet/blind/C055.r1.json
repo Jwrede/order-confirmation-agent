@@ -1,0 +1,55 @@
+{
+ "case": "C055",
+ "cost_usd": 0.008129500000000001,
+ "duration_ms": 2473,
+ "effort": null,
+ "key": "ae525d70d31982cb",
+ "model": "sonnet",
+ "output": {
+  "document_number": "OA-77916",
+  "lines": [
+   {
+    "description": "Power supply 24 V 5 A",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 42.1,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-12",
+      "quantity": 100,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "NL-5002",
+    "unit": "PCE"
+   },
+   {
+    "description": "Cable M12 5-pin 5 m",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 9.95,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 50,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "NL-7004",
+    "unit": "PCE"
+   }
+  ]
+ },
+ "prompt": "<message>\nFrom: Order Desk <orders@nordlicht-electronics.example>\nSubject: RE: Purchase order 4500010055 - order acknowledgement OA-77916\n\nDear purchasing team,\n\nthank you for your purchase order 4500010055 dated 06 Jan 2027. We acknowledge it under our reference OA-77916 as follows:\n\n- Your line 10: 100 pcs NL-5002 (Power supply 24 V 5 A) at EUR 42.10 per unit, delivery 12 Feb 2027\n- Your line 20: 50 pcs NL-7004 (Cable M12 5-pin 5 m) at EUR 9.95 per unit, delivery to be advised\n\nKind regards\nOrder Desk\nNordlicht Electronics Ltd\n</message>\n\nOur purchase order 4500010055 in the ERP (supplier S200):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"NL-5002\",\n  \"description\": \"Power supply 24 V 5 A\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"NL-7004\",\n  \"description\": \"Cable M12 5-pin 5 m\",\n  \"unit\": \"PCE\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "run": 1,
+ "variant": "blind"
+}

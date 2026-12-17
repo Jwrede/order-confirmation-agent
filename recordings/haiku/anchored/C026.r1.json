@@ -1,0 +1,75 @@
+{
+ "case": "C026",
+ "cost_usd": 0.00064243,
+ "duration_ms": 4550,
+ "effort": null,
+ "key": "cf87eb5fda6c7ec7",
+ "model": "haiku",
+ "output": {
+  "deviations": [],
+  "document_number": "2027-AB-1098",
+  "lines": [
+   {
+    "description": "Gehaeuse PP grau 220x120",
+    "discount_percent": 10,
+    "po_item": 10,
+    "price": 186,
+    "price_unit": 100,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-18",
+      "quantity": 500,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "VK-PP-220",
+    "unit": "PCE"
+   },
+   {
+    "description": "Schutzkappe PE 50 mm",
+    "discount_percent": 10,
+    "po_item": 20,
+    "price": 24.6,
+    "price_unit": 100,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-18",
+      "quantity": 400,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "VK-PE-050",
+    "unit": "PCE"
+   },
+   {
+    "description": "Schlauch PVC 12x2",
+    "discount_percent": 10,
+    "po_item": 30,
+    "price": 128,
+    "price_unit": 100,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-18",
+      "quantity": 250,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "VK-SL-300",
+    "unit": "MTR"
+   }
+  ],
+  "verdict": "match"
+ },
+ "prompt": "<message>\nVon: Vertrieb Innendienst <innendienst@veltra.example>\nBetreff: Auftragsbestaetigung 2027-AB-1098\n\nGuten Tag,\n\nwir bestaetigen Ihren Auftrag wie folgt.\n\nAuftragsbestaetigung 2027-AB-1098\nBestellnummer Kunde: 4500010026\nBelegdatum: 09.01.2027\n\nPos | Kd.-Pos | Material | Text | Menge | ME | Listenpreis je 100 ME EUR | Rabatt | Termin\n1 | 10 | VK-PP-220 | Gehaeuse PP grau 220x120 | 500 | ST | 186,00 | 10 % | 2027-02-18\n2 | 20 | VK-PE-050 | Schutzkappe PE 50 mm | 400 | ST | 24,60 | 10 % | 2027-02-18\n3 | 30 | VK-SL-300 | Schlauch PVC 12x2 | 250 | M | 128,00 | 10 % | 2027-02-18\n\nPreise netto zzgl. MwSt. Lieferbedingung: FCA Werk.\n\nFreundliche Gruesse\nVertrieb Innendienst\nVeltra Kunststoffe GmbH\n</message>\n\nOur purchase order 4500010026 in the ERP (supplier S400):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"VK-PP-220\",\n  \"description\": \"Gehaeuse PP grau 220x120\",\n  \"unit\": \"PCE\",\n  \"quantity\": 500.0,\n  \"net_price_per_unit\": 1.674,\n  \"requested_delivery\": \"2027-02-18\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"VK-PE-050\",\n  \"description\": \"Schutzkappe PE 50 mm\",\n  \"unit\": \"PCE\",\n  \"quantity\": 400.0,\n  \"net_price_per_unit\": 0.2205,\n  \"requested_delivery\": \"2027-02-18\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"VK-SL-300\",\n  \"description\": \"Schlauch PVC 12x2\",\n  \"unit\": \"MTR\",\n  \"quantity\": 250.0,\n  \"net_price_per_unit\": 1.152,\n  \"requested_delivery\": \"2027-02-18\"\n }\n]\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "run": 1,
+ "variant": "anchored"
+}

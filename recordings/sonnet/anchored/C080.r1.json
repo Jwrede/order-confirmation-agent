@@ -1,0 +1,77 @@
+{
+ "case": "C080",
+ "cost_usd": 0.0121549,
+ "duration_ms": 3815,
+ "effort": null,
+ "key": "0b3aac3da615fbdd",
+ "model": "sonnet",
+ "output": {
+  "deviations": [
+   "Position 30: kein Liefertermin bestätigt (\"folgt\"); angefragt war 2027-03-02."
+  ],
+  "document_number": "GS/AB/27/136",
+  "lines": [
+   {
+    "description": "Winkelkonsole verzinkt 50 mm",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 14.2,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-23",
+      "quantity": 12,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-WK-50",
+    "unit": "PCE"
+   },
+   {
+    "description": "Flachstahl 40x5 S235",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 6.85,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-23",
+      "quantity": 25,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-FL-200",
+    "unit": "MTR"
+   },
+   {
+    "description": "Gitterrost 30/30 1000x500",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 78,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 20,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-GI-30",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "deviation"
+ },
+ "prompt": "<message>\nVon: Buero <buero@gerber-metallbau.example>\nBetreff: Ihre Bestellung 4500010080\n\nGerber & Sohn Metallbau GmbH - Auftragsbestaetigung\n\nUnser Zeichen: GS/AB/27/136        Ihr Zeichen: Bestellung 4500010080\n\nWir bestaetigen dankend:\n\nIhre Position 10 - Art. GS-WK-50 Winkelkonsole verzinkt 50 mm\n   Menge: 12 Stueck   Einzelpreis: 14,20 EUR   Liefertermin: 23.02.2027\n\nIhre Position 20 - Art. GS-FL-200 Flachstahl 40x5 S235\n   Menge: 25 lfm   Einzelpreis: 6,85 EUR   Liefertermin: 23.02.2027\n\nIhre Position 30 - Art. GS-GI-30 Gitterrost 30/30 1000x500\n   Menge: 20 Stueck   Einzelpreis: 78,00 EUR   Liefertermin: folgt\n\nMit freundlichen Gruessen\nGerber & Sohn Metallbau GmbH\n</message>\n\nOur purchase order 4500010080 in the ERP (supplier S600):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"GS-WK-50\",\n  \"description\": \"Winkelkonsole verzinkt 50 mm\",\n  \"unit\": \"PCE\",\n  \"quantity\": 12.0,\n  \"net_price_per_unit\": 14.2,\n  \"requested_delivery\": \"2027-02-23\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"GS-FL-200\",\n  \"description\": \"Flachstahl 40x5 S235\",\n  \"unit\": \"MTR\",\n  \"quantity\": 25.0,\n  \"net_price_per_unit\": 6.85,\n  \"requested_delivery\": \"2027-02-23\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"GS-GI-30\",\n  \"description\": \"Gitterrost 30/30 1000x500\",\n  \"unit\": \"PCE\",\n  \"quantity\": 20.0,\n  \"net_price_per_unit\": 78.0,\n  \"requested_delivery\": \"2027-03-02\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "run": 1,
+ "variant": "anchored"
+}

@@ -1,0 +1,90 @@
+{
+ "case": "C007",
+ "cost_usd": 0.0109415,
+ "duration_ms": 3107,
+ "effort": null,
+ "key": "1d1a4a64d470fda3",
+ "model": "sonnet",
+ "output": {
+  "document_number": "AB-27-00454",
+  "lines": [
+   {
+    "description": "Zahnriemen HTD 8M-1200",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 61.2,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-10",
+      "quantity": 10,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "KA-2210",
+    "unit": "PCE"
+   },
+   {
+    "description": "Kupplung elastisch D40",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 38.9,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-17",
+      "quantity": 20,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "KA-1102",
+    "unit": "PCE"
+   },
+   {
+    "description": "Getriebemotor 0,37 kW",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 412.5,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-10",
+      "quantity": 12,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "KA-4471",
+    "unit": "PCE"
+   },
+   {
+    "description": "Frachtkostenpauschale",
+    "discount_percent": 0,
+    "po_item": null,
+    "price": 45,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 1,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "",
+    "unit": "PCE"
+   }
+  ]
+ },
+ "prompt": "<message>\nVon: Auftragsabwicklung <ab@kessler-antriebe.example>\nBetreff: Auftragsbestaetigung AB-27-00454 zu Ihrer Bestellung 4500010007\n\nSehr geehrte Damen und Herren,\n\nanbei unsere Auftragsbestaetigung.\n\nAUFTRAGSBESTAETIGUNG Nr. AB-27-00454                 Datum: 09.01.2027\nIhre Bestellung: 4500010007 vom 06.01.2027\n\nPos  Ihre Pos  Artikel-Nr.  Bezeichnung                          Menge ME   Preis/ME EUR  Liefertermin\n1    10        KA-2210      Zahnriemen HTD 8M-1200                  10 Stk         61,20  10.02.2027\n2    20        KA-1102      Kupplung elastisch D40                  20 Stk         38,90  17.02.2027\n3    30        KA-4471      Getriebemotor 0,37 kW                   12 Stk        412,50  10.02.2027\n4                           Frachtkostenpauschale                    1             45,00\n\nLieferung frei Haus, Zahlungsbedingungen: 30 Tage netto.\nEs gelten unsere Allgemeinen Geschaeftsbedingungen.\n\nMit freundlichen Gruessen\nAuftragsabwicklung\nKessler Antriebstechnik GmbH\n</message>\n\nOur purchase order 4500010007 in the ERP (supplier S100):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"KA-2210\",\n  \"description\": \"Zahnriemen HTD 8M-1200\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"KA-1102\",\n  \"description\": \"Kupplung elastisch D40\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"KA-4471\",\n  \"description\": \"Getriebemotor 0,37 kW\",\n  \"unit\": \"PCE\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "variant": "blind"
+}

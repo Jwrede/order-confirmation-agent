@@ -1,0 +1,60 @@
+{
+ "case": "C062",
+ "cost_usd": 0.0008965,
+ "duration_ms": 5495,
+ "effort": null,
+ "key": "7d570d6970129f35",
+ "model": "haiku",
+ "output": {
+  "deviations": [
+   "Pos. 10: delivery confirmed for 2027-02-22, which is 3 days after the requested date 2027-02-19 (must not be after the requested date). The year 2027 is assumed because the confirmation gives only '22.02.'.",
+   "Pos. 20: delivery in KW 7 2027 (Friday 2027-02-19) is on the requested date, within tolerance.",
+   "Pos. 10 and 20: prices, quantities (5000 PCE), article numbers and units agree with the order."
+  ],
+  "document_number": "BS-2027-319",
+  "lines": [
+   {
+    "description": "Scheibe 10,5 DIN 125",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 0.012,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-22",
+      "quantity": 5000,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "BS-SB-10",
+    "unit": "PCE"
+   },
+   {
+    "description": "Sechskantschraube M10x60 8.8",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 0.162,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 5000,
+      "week": "2027-W07"
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "BS-M10x60",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "deviation"
+ },
+ "prompt": "<message>\nVon: Jana Brandt <j.brandt@brandt-schrauben.example>\nBetreff: AW: Bestellung 4500010062\n\nHallo zusammen,\n\ndanke fuer die Bestellung 4500010062, hier kurz unsere Bestaetigung (unsere Nr. BS-2027-319):\n\nPos. 10, BS-SB-10 Scheibe 10,5 DIN 125: 5.000 Stueck zu 0,012 EUR je Stueck, Lieferung am 22.02..\nPos. 20, BS-M10x60 Sechskantschraube M10x60 8.8: 5.000 Stueck zu 0,162 EUR je Stueck, Lieferung in KW 7.\n\nViele Gruesse\nJana Brandt\nBrandt Schrauben KG\nTelefon 0000 000000\n</message>\n\nOur purchase order 4500010062 in the ERP (supplier S300):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"BS-SB-10\",\n  \"description\": \"Scheibe 10,5 DIN 125\",\n  \"unit\": \"PCE\",\n  \"quantity\": 5000.0,\n  \"net_price_per_unit\": 0.012,\n  \"requested_delivery\": \"2027-02-19\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"BS-M10x60\",\n  \"description\": \"Sechskantschraube M10x60 8.8\",\n  \"unit\": \"PCE\",\n  \"quantity\": 5000.0,\n  \"net_price_per_unit\": 0.162,\n  \"requested_delivery\": \"2027-02-19\"\n }\n]\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "variant": "anchored"
+}

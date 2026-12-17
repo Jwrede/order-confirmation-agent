@@ -1,0 +1,74 @@
+{
+ "case": "C041",
+ "cost_usd": 0.0116449,
+ "duration_ms": 3514,
+ "effort": null,
+ "key": "76ee90e45b98887f",
+ "model": "sonnet",
+ "output": {
+  "deviations": [],
+  "document_number": "GS/AB/27/118",
+  "lines": [
+   {
+    "description": "Rohr 48,3x2,6 verzinkt",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 11.3,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 40,
+      "week": "2027-W04"
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-RO-48",
+    "unit": "MTR"
+   },
+   {
+    "description": "Flachstahl 40x5 S235",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 6.85,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 20,
+      "week": "2027-W04"
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-FL-200",
+    "unit": "MTR"
+   },
+   {
+    "description": "Halteblech gekantet",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 9.6,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 100,
+      "week": "2027-W05"
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-HA-12",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "match"
+ },
+ "prompt": "<message>\nVon: Buero <buero@gerber-metallbau.example>\nBetreff: Ihre Bestellung 4500010041\n\nGerber & Sohn Metallbau GmbH - Auftragsbestaetigung\n\nUnser Zeichen: GS/AB/27/118        Ihr Zeichen: Bestellung 4500010041\n\nWir bestaetigen dankend:\n\nIhre Position 10 - Art. GS-RO-48 Rohr 48,3x2,6 verzinkt\n   Menge: 40 lfm   Einzelpreis: 11,30 EUR   Liefertermin: KW 04/2027\n\nIhre Position 20 - Art. GS-FL-200 Flachstahl 40x5 S235\n   Menge: 20 lfm   Einzelpreis: 6,85 EUR   Liefertermin: KW 04/2027\n\nIhre Position 30 - Art. GS-HA-12 Halteblech gekantet\n   Menge: 100 Stueck   Einzelpreis: 9,60 EUR   Liefertermin: KW 05/2027\n\nMit freundlichen Gruessen\nGerber & Sohn Metallbau GmbH\n</message>\n\nOur purchase order 4500010041 in the ERP (supplier S600):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"GS-RO-48\",\n  \"description\": \"Rohr 48,3x2,6 verzinkt\",\n  \"unit\": \"MTR\",\n  \"quantity\": 40.0,\n  \"net_price_per_unit\": 11.3,\n  \"requested_delivery\": \"2027-01-29\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"GS-FL-200\",\n  \"description\": \"Flachstahl 40x5 S235\",\n  \"unit\": \"MTR\",\n  \"quantity\": 20.0,\n  \"net_price_per_unit\": 6.85,\n  \"requested_delivery\": \"2027-01-29\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"GS-HA-12\",\n  \"description\": \"Halteblech gekantet\",\n  \"unit\": \"PCE\",\n  \"quantity\": 100.0,\n  \"net_price_per_unit\": 9.6,\n  \"requested_delivery\": \"2027-02-05\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "variant": "anchored"
+}

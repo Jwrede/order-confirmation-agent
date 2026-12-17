@@ -1,0 +1,58 @@
+{
+ "case": "C045",
+ "cost_usd": 0.0096569,
+ "duration_ms": 2945,
+ "effort": null,
+ "key": "6610b249bbdb9763",
+ "model": "sonnet",
+ "output": {
+  "deviations": [
+   "Position 10: Preis 7,06 EUR je m statt 6,85 EUR (ca. +3,1 %, über der Toleranz von 1 %)"
+  ],
+  "document_number": "GS/AB/27/126",
+  "lines": [
+   {
+    "description": "Flachstahl 40x5 S235",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 7.06,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-17",
+      "quantity": 12,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-FL-200",
+    "unit": "MTR"
+   },
+   {
+    "description": "Halteblech gekantet",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 9.6,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-17",
+      "quantity": 40,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "GS-HA-12",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "deviation"
+ },
+ "prompt": "<message>\nVon: Buero <buero@gerber-metallbau.example>\nBetreff: Ihre Bestellung 4500010045\n\nGerber & Sohn Metallbau GmbH - Auftragsbestaetigung\n\nUnser Zeichen: GS/AB/27/126        Ihr Zeichen: Bestellung 4500010045\n\nWir bestaetigen dankend:\n\nIhre Position 10 - Art. GS-FL-200 Flachstahl 40x5 S235\n   Menge: 12 lfm   Einzelpreis: 7,06 EUR   Liefertermin: 17.02.2027\n\nIhre Position 20 - Art. GS-HA-12 Halteblech gekantet\n   Menge: 40 Stueck   Einzelpreis: 9,60 EUR   Liefertermin: 17.02.2027\n\nMit freundlichen Gruessen\nGerber & Sohn Metallbau GmbH\n</message>\n\nOur purchase order 4500010045 in the ERP (supplier S600):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"GS-FL-200\",\n  \"description\": \"Flachstahl 40x5 S235\",\n  \"unit\": \"MTR\",\n  \"quantity\": 12.0,\n  \"net_price_per_unit\": 6.85,\n  \"requested_delivery\": \"2027-02-17\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"GS-HA-12\",\n  \"description\": \"Halteblech gekantet\",\n  \"unit\": \"PCE\",\n  \"quantity\": 40.0,\n  \"net_price_per_unit\": 9.6,\n  \"requested_delivery\": \"2027-02-17\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "variant": "anchored"
+}

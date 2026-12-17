@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "order-confirmation-agent"
+version = "0.1.0"
+description = "LLM agent that checks supplier order confirmations against purchase orders in a SAP CAP service (OData V4), with ERP tolerance rules, an evidence check and buyer approval; measured on 48 confirmations"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+oca = "oca.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

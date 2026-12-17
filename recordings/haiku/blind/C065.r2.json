@@ -1,0 +1,73 @@
+{
+ "case": "C065",
+ "cost_usd": 0.0005057600000000001,
+ "duration_ms": 3603,
+ "effort": null,
+ "key": "23928e9d07f51f14",
+ "model": "haiku",
+ "output": {
+  "document_number": "BS-2027-322",
+  "lines": [
+   {
+    "description": "Sechskantschraube M8x40 8.8 verzinkt",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 84,
+    "price_unit": 1000,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 2500,
+      "week": "2027-W06"
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "BS-M8x40",
+    "unit": "PCE"
+   },
+   {
+    "description": "Duebel 8x40",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 45,
+    "price_unit": 1000,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 5000,
+      "week": "2027-W07"
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "BS-DU-8",
+    "unit": "PCE"
+   },
+   {
+    "description": "Sechskantmutter M8",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 22.68,
+    "price_unit": 1000,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": null,
+      "quantity": 1000,
+      "week": "2027-W06"
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "BS-MU-M8",
+    "unit": "PCE"
+   }
+  ]
+ },
+ "prompt": "<message>\nVon: Jana Brandt <j.brandt@brandt-schrauben.example>\nBetreff: AW: Bestellung 4500010065\n\nHallo zusammen,\n\ndanke fuer die Bestellung 4500010065, hier kurz unsere Bestaetigung (unsere Nr. BS-2027-322):\n\nPos. 10, BS-M8x40 Sechskantschraube M8x40 8.8 verzinkt: 2.500 Stueck zu 84,00 EUR je 1.000 Stueck, Lieferung in KW 6.\nPos. 20, BS-DU-8 Duebel 8x40: 5.000 Stueck zu 45,00 EUR je 1.000 Stueck, Lieferung in KW 7.\nPos. 30, BS-MU-M8 Sechskantmutter M8: 1.000 Stueck zu 22,68 EUR je 1.000 Stueck, Lieferung in KW 6.\n\nViele Gruesse\nJana Brandt\nBrandt Schrauben KG\nTelefon 0000 000000\n</message>\n\nOur purchase order 4500010065 in the ERP (supplier S300):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"BS-M8x40\",\n  \"description\": \"Sechskantschraube M8x40 8.8 verzinkt\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"BS-DU-8\",\n  \"description\": \"Duebel 8x40\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"BS-MU-M8\",\n  \"description\": \"Sechskantmutter M8\",\n  \"unit\": \"PCE\"\n }\n]\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "run": 2,
+ "variant": "blind"
+}

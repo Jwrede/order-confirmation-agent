@@ -1,0 +1,77 @@
+{
+ "case": "C077",
+ "cost_usd": 0.0138789,
+ "duration_ms": 5055,
+ "effort": null,
+ "key": "15e79b56fe5115b2",
+ "model": "sonnet",
+ "output": {
+  "deviations": [
+   "Line 20 (HF-415): only 60 PCE confirmed instead of 100 PCE."
+  ],
+  "document_number": "HFS-5568",
+  "lines": [
+   {
+    "description": "Check valve DN32",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 31.4,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": true,
+      "date": "2027-02-26",
+      "quantity": 40,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-230",
+    "unit": "PCE"
+   },
+   {
+    "description": "Pressure gauge 0-16 bar",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 12.75,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": true,
+      "date": "2027-02-26",
+      "quantity": 60,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-415",
+    "unit": "PCE"
+   },
+   {
+    "description": "Ball valve DN25 PN40",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 23.9,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": true,
+      "date": "2027-02-26",
+      "quantity": 10,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "HF-110",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "deviation"
+ },
+ "prompt": "<message>\nFrom: Sales Team <sales@hollis-fluid.example>\nSubject: RE: PO 4500010077\n\nHello,\n\nwe confirm your purchase order 4500010077 with the following changes (order acknowledgement HFS-5568):\n\n- Line 20: we can only supply 60 units.\n\nAll other lines as ordered.\n\nNew in our range: HF-115 ball valve DN25 stainless steel, EUR 31.20 per unit, 50 units in stock, delivery within 10 days. Our customer service is closed from 24 Dec 2026 to 01 Jan 2027.\n\nBest regards\nSales Team\nHollis Fluid Systems\n\n-----Original Message-----\nPurchase order 4500010077 of 23 Jan 2027\nLine 10  HF-230  Check valve DN32  quantity 40 PCE  price EUR 31.40  delivery 2027-02-26\nLine 20  HF-415  Pressure gauge 0-16 bar  quantity 100 PCE  price EUR 12.75  delivery 2027-02-26\nLine 30  HF-110  Ball valve DN25 PN40  quantity 10 PCE  price EUR 23.90  delivery 2027-02-26\n</message>\n\nOur purchase order 4500010077 in the ERP (supplier S500):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"HF-230\",\n  \"description\": \"Check valve DN32\",\n  \"unit\": \"PCE\",\n  \"quantity\": 40.0,\n  \"net_price_per_unit\": 31.4,\n  \"requested_delivery\": \"2027-02-26\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"HF-415\",\n  \"description\": \"Pressure gauge 0-16 bar\",\n  \"unit\": \"PCE\",\n  \"quantity\": 100.0,\n  \"net_price_per_unit\": 12.75,\n  \"requested_delivery\": \"2027-02-26\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"HF-110\",\n  \"description\": \"Ball valve DN25 PN40\",\n  \"unit\": \"PCE\",\n  \"quantity\": 10.0,\n  \"net_price_per_unit\": 23.9,\n  \"requested_delivery\": \"2027-02-26\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "run": 1,
+ "variant": "anchored"
+}

@@ -1,0 +1,57 @@
+{
+ "case": "C071",
+ "cost_usd": 0.0099389,
+ "duration_ms": 3098,
+ "effort": null,
+ "key": "ae2474b72d41bd90",
+ "model": "sonnet",
+ "output": {
+  "deviations": [],
+  "document_number": "2027-AB-1153",
+  "lines": [
+   {
+    "description": "Stopfen PA M16",
+    "discount_percent": 10,
+    "po_item": 10,
+    "price": 12.4,
+    "price_unit": 100,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-16",
+      "quantity": 500,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "VK-ST-016",
+    "unit": "PCE"
+   },
+   {
+    "description": "Schlauch PVC 12x2",
+    "discount_percent": 10,
+    "po_item": 20,
+    "price": 128,
+    "price_unit": 100,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-23",
+      "quantity": 250,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "VK-SL-300",
+    "unit": "MTR"
+   }
+  ],
+  "verdict": "match"
+ },
+ "prompt": "<message>\nVon: Vertrieb Innendienst <innendienst@veltra.example>\nBetreff: Auftragsbestaetigung 2027-AB-1153\n\nGuten Tag,\n\nwir bestaetigen Ihren Auftrag wie folgt.\n\nAuftragsbestaetigung 2027-AB-1153\nBestellnummer Kunde: 4500010071\nBelegdatum: 13.01.2027\n\nPos | Kd.-Pos | Material | Text | Menge | ME | Listenpreis je 100 ME EUR | Termin\n1 | 10 | VK-ST-016 | Stopfen PA M16 | 500 | ST | 12,40 | 2027-02-16\n2 | 20 | VK-SL-300 | Schlauch PVC 12x2 | 250 | M | 128,00 | 2027-02-23\n\nAuf alle Positionen gewaehren wir 10 % Rabatt.\n\nPreise netto zzgl. MwSt. Lieferbedingung: FCA Werk.\n\nFreundliche Gruesse\nVertrieb Innendienst\nVeltra Kunststoffe GmbH\n</message>\n\nOur purchase order 4500010071 in the ERP (supplier S400):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"VK-ST-016\",\n  \"description\": \"Stopfen PA M16\",\n  \"unit\": \"PCE\",\n  \"quantity\": 500.0,\n  \"net_price_per_unit\": 0.1116,\n  \"requested_delivery\": \"2027-02-16\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"VK-SL-300\",\n  \"description\": \"Schlauch PVC 12x2\",\n  \"unit\": \"MTR\",\n  \"quantity\": 250.0,\n  \"net_price_per_unit\": 1.152,\n  \"requested_delivery\": \"2027-02-23\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "run": 1,
+ "variant": "anchored"
+}

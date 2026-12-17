@@ -1,0 +1,73 @@
+{
+ "case": "C012",
+ "cost_usd": 0.0003361,
+ "duration_ms": 2102,
+ "effort": null,
+ "key": "53e8fdb56b187772",
+ "model": "haiku",
+ "output": {
+  "document_number": "OA-77851",
+  "lines": [
+   {
+    "description": "Signal tower LED 3-tier (successor type)",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 57.3,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-24",
+      "quantity": 10,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "NL-6120-B",
+    "unit": "PCE"
+   },
+   {
+    "description": "Cable M12 5-pin 5 m",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 9.95,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-24",
+      "quantity": 40,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "NL-7004",
+    "unit": "PCE"
+   },
+   {
+    "description": "Terminal block 4 mm2",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 0.62,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-03-03",
+      "quantity": 500,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "NL-8800",
+    "unit": "PCE"
+   }
+  ]
+ },
+ "prompt": "<message>\nFrom: Order Desk <orders@nordlicht-electronics.example>\nSubject: RE: Purchase order 4500010012 - order acknowledgement OA-77851\n\nDear purchasing team,\n\nthank you for your purchase order 4500010012 dated 21 Jan 2027. We acknowledge it under our reference OA-77851 as follows:\n\n- Your line 10: 10 pcs NL-6120-B (Signal tower LED 3-tier (successor type)) at EUR 57.30 per unit, delivery 24 Feb 2027\n- Your line 20: 40 pcs NL-7004 (Cable M12 5-pin 5 m) at EUR 9.95 per unit, delivery 24 Feb 2027\n- Your line 30: 500 pcs NL-8800 (Terminal block 4 mm2) at EUR 0.62 per unit, delivery 03 Mar 2027\n\nKind regards\nOrder Desk\nNordlicht Electronics Ltd\n</message>\n\nOur purchase order 4500010012 in the ERP (supplier S200):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"NL-6120\",\n  \"description\": \"Signal tower LED 3-tier\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"NL-7004\",\n  \"description\": \"Cable M12 5-pin 5 m\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"NL-8800\",\n  \"description\": \"Terminal block 4 mm2\",\n  \"unit\": \"PCE\"\n }\n]\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "run": 1,
+ "variant": "blind"
+}

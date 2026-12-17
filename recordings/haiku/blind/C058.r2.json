@@ -1,0 +1,73 @@
+{
+ "case": "C058",
+ "cost_usd": 0.00042841000000000005,
+ "duration_ms": 2991,
+ "effort": null,
+ "key": "eecbbe09819ff95d",
+ "model": "haiku",
+ "output": {
+  "document_number": "OA-77955",
+  "lines": [
+   {
+    "description": "Terminal block 4 mm2",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 0.62,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-16",
+      "quantity": 1000,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "NL-8800",
+    "unit": "PCE"
+   },
+   {
+    "description": "Power supply 24 V 5 A",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 42.1,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-16",
+      "quantity": 12,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "NL-5002",
+    "unit": "PCE"
+   },
+   {
+    "description": "Signal tower LED 3-tier",
+    "discount_percent": 0,
+    "po_item": 30,
+    "price": 57.3,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-24",
+      "quantity": 10,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "NL-6120",
+    "unit": "PCE"
+   }
+  ]
+ },
+ "prompt": "<message>\nFrom: Order Desk <orders@nordlicht-electronics.example>\nSubject: RE: Purchase order 4500010058 - order acknowledgement OA-77955\n\nDear purchasing team,\n\nthank you for your purchase order 4500010058 dated 11 Jan 2027. We acknowledge it under our reference OA-77955 as follows. This acknowledgement replaces our acknowledgement of yesterday (see below):\n\n- Your line 10: 1,000 pcs NL-8800 (Terminal block 4 mm2) at EUR 0.62 per unit, delivery 16 Feb 2027\n- Your line 20: 12 pcs NL-5002 (Power supply 24 V 5 A) at EUR 42.10 per unit, delivery 16 Feb 2027\n- Your line 30: 10 pcs NL-6120 (Signal tower LED 3-tier) at EUR 57.30 per unit, delivery 24 Feb 2027\n\nKind regards\nOrder Desk\nNordlicht Electronics Ltd\n\n-----Original Message-----\nFrom: Order Desk <orders@nordlicht-electronics.example>\nSubject: order acknowledgement OA-77955 (previous version)\n\n- Your line 10: 1,000 pcs NL-8800 at EUR 0.62 per unit, delivery 16 Feb 2027\n- Your line 20: 12 pcs NL-5002 at EUR 42.10 per unit, delivery 16 Feb 2027\n- Your line 30: 10 pcs NL-6120 at EUR 57.30 per unit, delivery 23 Feb 2027\n</message>\n\nOur purchase order 4500010058 in the ERP (supplier S200):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"NL-8800\",\n  \"description\": \"Terminal block 4 mm2\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"NL-5002\",\n  \"description\": \"Power supply 24 V 5 A\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 30,\n  \"supplier_part_no\": \"NL-6120\",\n  \"description\": \"Signal tower LED 3-tier\",\n  \"unit\": \"PCE\"\n }\n]\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "run": 2,
+ "variant": "blind"
+}

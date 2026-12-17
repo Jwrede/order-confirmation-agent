@@ -1,0 +1,55 @@
+{
+ "case": "C011",
+ "cost_usd": 0.00026685,
+ "duration_ms": 1698,
+ "effort": null,
+ "key": "146a46c340b6d007",
+ "model": "haiku",
+ "output": {
+  "document_number": "OA-77838",
+  "lines": [
+   {
+    "description": "Cable M12 5-pin 5 m",
+    "discount_percent": 0,
+    "po_item": 10,
+    "price": 9.95,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-03",
+      "quantity": 100,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "NL-7004",
+    "unit": "PCE"
+   },
+   {
+    "description": "Signal tower LED 3-tier",
+    "discount_percent": 0,
+    "po_item": 20,
+    "price": 57.3,
+    "price_unit": 1,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-03",
+      "quantity": 3,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "NL-6120",
+    "unit": "PCE"
+   }
+  ]
+ },
+ "prompt": "<message>\nFrom: Order Desk <orders@nordlicht-electronics.example>\nSubject: RE: Purchase order 4500010011 - order acknowledgement OA-77838\n\nDear purchasing team,\n\nthank you for your purchase order 4500010011 dated 04 Jan 2027. We acknowledge it under our reference OA-77838 as follows:\n\n- Your line 10: 100 pcs NL-7004 (Cable M12 5-pin 5 m) at EUR 9.95 per unit, delivery 03 Feb 2027\n- Your line 20: 3 pcs NL-6120 (Signal tower LED 3-tier) at EUR 57.30 per unit, delivery 03 Feb 2027\n\nKind regards\nOrder Desk\nNordlicht Electronics Ltd\n</message>\n\nOur purchase order 4500010011 in the ERP (supplier S200):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"NL-7004\",\n  \"description\": \"Cable M12 5-pin 5 m\",\n  \"unit\": \"PCE\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"NL-6120\",\n  \"description\": \"Signal tower LED 3-tier\",\n  \"unit\": \"PCE\"\n }\n]\n",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ],
+ "run": 1,
+ "variant": "blind"
+}

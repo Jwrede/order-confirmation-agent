@@ -1,0 +1,59 @@
+{
+ "case": "C027",
+ "cost_usd": 0.0106669,
+ "duration_ms": 3386,
+ "effort": null,
+ "key": "7524675ae88a4b72",
+ "model": "sonnet",
+ "output": {
+  "deviations": [
+   "Item 10: confirmed net price 0.3895 EUR per unit (41.00 per 100 less 5 %) vs. order price 0.369 EUR, about 5.6 % higher (tolerance 1 %)."
+  ],
+  "document_number": "2027-AB-1103",
+  "lines": [
+   {
+    "description": "Kabelverschraubung PA M12",
+    "discount_percent": 5,
+    "po_item": 10,
+    "price": 41,
+    "price_unit": 100,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-17",
+      "quantity": 500,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "VK-PA-012",
+    "unit": "PCE"
+   },
+   {
+    "description": "Stopfen PA M16",
+    "discount_percent": 10,
+    "po_item": 20,
+    "price": 12.4,
+    "price_unit": 100,
+    "schedule": [
+     {
+      "as_ordered": false,
+      "date": "2027-02-24",
+      "quantity": 200,
+      "week": null
+     }
+    ],
+    "status": "confirmed",
+    "supplier_part_no": "VK-ST-016",
+    "unit": "PCE"
+   }
+  ],
+  "verdict": "deviation"
+ },
+ "prompt": "<message>\nVon: Vertrieb Innendienst <innendienst@veltra.example>\nBetreff: Auftragsbestaetigung 2027-AB-1103\n\nGuten Tag,\n\nwir bestaetigen Ihren Auftrag wie folgt.\n\nAuftragsbestaetigung 2027-AB-1103\nBestellnummer Kunde: 4500010027\nBelegdatum: 15.01.2027\n\nPos | Kd.-Pos | Material | Text | Menge | ME | Listenpreis je 100 ME EUR | Rabatt | Termin\n1 | 10 | VK-PA-012 | Kabelverschraubung PA M12 | 500 | ST | 41,00 | 5 % | 2027-02-17\n2 | 20 | VK-ST-016 | Stopfen PA M16 | 200 | ST | 12,40 | 10 % | 2027-02-24\n\nPreise netto zzgl. MwSt. Lieferbedingung: FCA Werk.\n\nFreundliche Gruesse\nVertrieb Innendienst\nVeltra Kunststoffe GmbH\n</message>\n\nOur purchase order 4500010027 in the ERP (supplier S400):\n[\n {\n  \"item\": 10,\n  \"supplier_part_no\": \"VK-PA-012\",\n  \"description\": \"Kabelverschraubung PA M12\",\n  \"unit\": \"PCE\",\n  \"quantity\": 500.0,\n  \"net_price_per_unit\": 0.369,\n  \"requested_delivery\": \"2027-02-17\"\n },\n {\n  \"item\": 20,\n  \"supplier_part_no\": \"VK-ST-016\",\n  \"description\": \"Stopfen PA M16\",\n  \"unit\": \"PCE\",\n  \"quantity\": 200.0,\n  \"net_price_per_unit\": 0.1116,\n  \"requested_delivery\": \"2027-02-24\"\n }\n]\n",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ],
+ "run": 1,
+ "variant": "anchored"
+}
